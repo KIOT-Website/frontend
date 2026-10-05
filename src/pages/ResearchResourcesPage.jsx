@@ -907,7 +907,7 @@ const ResearchSummaryDashboard = ({ deptName }) => {
 
     const periodText = '01.06.2023 to 31.05.2026';
     const totalPubs = isCivil ? 56 : (isAIDS ? 113 : (isCSBS ? 64 : (isCSE ? 400 : (isEEE ? 110 : (isMCA ? 56 : (isMech ? 79 : (isSH ? 19 : (isECE ? 134 : (isIT ? 13 : (isMBA ? 99 : 221))))))))));
-    const totalPatentsText = isCivil ? '08' : (isAIDS ? '07' : (isCSBS ? '05' : (isCSE ? '11' : (isEEE ? '15' : (isMCA ? '00' : (isMech ? '10' : (isSH ? '03' : (isECE ? '08' : (isIT ? '-' : (isMBA ? '11' : '08'))))))))));
+    const totalPatentsText = isCivil ? '08' : (isAIDS ? '07' : (isCSBS ? '05' : (isCSE ? '11' : (isEEE ? '15' : (isMCA ? '00' : (isMech ? '10' : (isSH ? '03' : (isECE ? '08' : (isIT ? '03' : (isMBA ? '11' : '08'))))))))));
     const totalGrantsText = isCivil ? '11' : (isAIDS ? '02' : (isCSBS ? '01' : (isCSE ? '02' : (isEEE ? '08' : (isMCA ? '00' : (isMech ? '02' : (isSH ? '00' : (isECE ? '02' : (isIT ? '-' : (isMBA ? '04' : '12'))))))))));
     const totalGrantsLabel = 'Projects / Consultancy Completed';
 
@@ -933,10 +933,10 @@ const ResearchSummaryDashboard = ({ deptName }) => {
         { color: '#ea580c', name: 'Book / Book Chapters',         count: '-' },
         { color: '#8b5cf6', name: 'Student Publications',         count: 18 },
     ] : (isIT ? [
-        { color: '#1e3a8a', name: 'Journal Publications',        count: '-' },
+        { color: '#1e3a8a', name: 'Journal Publications',        count: 13 },
         { color: '#3b82f6', name: 'Other Journal Publications',   count: '-' },
         { color: '#15803d', name: 'Conference Proceedings',       count: '-' },
-        { color: '#7c3aed', name: 'Patents Published / Granted',  count: '-' },
+        { color: '#7c3aed', name: 'Patents Published / Granted',  count: 3 },
         { color: '#ea580c', name: 'Book / Book Chapters',         count: '-' },
         { color: '#8b5cf6', name: 'Student Publications',         count: '-' },
     ] : (isMBA ? [
@@ -1004,7 +1004,7 @@ const ResearchSummaryDashboard = ({ deptName }) => {
         { color: '#ea580c', name: 'Patents Granted',   count: '-' },
     ] : (isIT ? [
         { color: '#15803d', name: 'Patents Filed',     count: '-' },
-        { color: '#3b82f6', name: 'Patents Published', count: '-' },
+        { color: '#3b82f6', name: 'Patents Published', count: '03' },
         { color: '#ea580c', name: 'Patents Granted',   count: '-' },
     ] : (isMBA ? [
         { color: '#15803d', name: 'Patents Filed',     count: '11' },

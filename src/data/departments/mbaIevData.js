@@ -30,7 +30,6 @@ export const mbaIevData = {
     mission: "M1: Developing analytical, problem-solving, and decision-making skills specifically tailored for managing entrepreneurial ventures and driving innovative change.\nM2: Nurturing entrepreneurial leadership traits through continuous industry interaction, industry-sponsored centres of excellence, and hands-on experiential learning.\nM3: Providing top-tier entrepreneurial education through domestic and international collaborations, enhancing cross-cultural competencies and global business perspectives.\nM4: Facilitating learning and innovation by engaging faculty who are thought leaders, actively involved in intensive research, and industrial consultancy focused on entrepreneurship and venture development.",
     peo: "PEO – 1: To make the graduates as Entrepreneurs and successfully run Ventures / Startups.\n\nPEO – 2: To make the graduates to be a Leading Player in Innovation Management.\n\nPEO – 3: To successfully contribute to Entrepreneurial Development or Play a Leading Role in Innovation / New Product Development in Corporates.",
     po: "PO – 1: Understand and apply the concepts of Entrepreneurship, Innovation and New Venture Development.\n\nPO – 2: Ability to find a business idea, build a prototype and launch to early customers in the market.\n\nPO – 3: Ability to choose appropriate business model to raise funds and to scale up the venture.\n\nPO – 4: Understand and apply the management theories & practices to solve business problems and successfully run Startups.\n\nPO – 5: Understand and practice Standards, Compliances (Ethical, Economical, Legal, Environmental, Sustainable Global, etc.).\n\nPO – 6: Ability to lead the team/venture, to be a collaborative team player, to strategically and innovatively take the venture towards growth.",
-    pso: "PSO – 1: Formulate a validated business model canvas and comprehensive business plan for a start-up.\n\nPSO – 2: Leverage business incubator resources to build functional prototypes and minimum viable products (MVPs).\n\nPSO – 3: Navigate early-stage funding rounds, intellectual property management, and product launch marketing.",
     whyChoose: [
       "Discover innovative research and technology",
       "Make final semester projects into innovative products",
@@ -65,17 +64,6 @@ export const mbaIevData = {
       { name: 'Prof. Gowrishankar M', designation: 'Assistant Professor', qualification: 'B.Tech(IT)., MBA.', specialization: 'HRM, Entrepreneurship Development', email: 'mgmba@kiot.ac.in', experience: 'Teaching: 5 Years, Research: 4 Years', publications: 'IJ:12, NJ:08, NC:04, IC:14', rating: 4.6, image: ievGowrishankarImg }
     ],
     labs: [
-      {
-        name: 'Industrial Linked Laboratories / COEs',
-        equipments: [
-          'CRM and HRM - ZOHO',
-          'Japanese Language Centre - iTokyo'
-        ],
-        icon: Building2
-      },
-
-      
-
       { name: 'IEV Innovation & Prototyping Space', equipment: '3D printers, design software, and brainstorming pods', icon: Rocket },
       {
         name: "Data Analysis and Business Modeling Lab",
@@ -119,46 +107,6 @@ export const mbaIevData = {
             appNo: "202441017675",
             date: "3/13/2024",
             status: "Applied"
-          },
-          {
-            inventors: "Mrs. D. Senchulakshmi",
-            title: "Device to Identify Financial Loan Eligibility of a Person",
-            type: "Design",
-            appNo: "393345-001",
-            date: "8/22/2023",
-            status: "Published"
-          },
-          {
-            inventors: "Prof. P. Manikandan",
-            title: "Financial Risk Assessment Device",
-            type: "Design",
-            appNo: "469755-001",
-            date: "11/6/2025",
-            status: "Published"
-          },
-          {
-            inventors: "Mrs. S. Vimala",
-            title: "Impact of Capital Marketing in Economic Development Country",
-            type: "Utility Patent",
-            appNo: "202521045360",
-            date: "5/10/2025",
-            status: "Published"
-          },
-          {
-            inventors: "Dr. R. Ambaliga Bharathi Kavithai",
-            title: "The Role of Performance-Based Budgeting in Financial Planning Management",
-            type: "Utility Patent",
-            appNo: "1243184",
-            date: "3/16/2026",
-            status: "Applied"
-          },
-          {
-            inventors: "Dr. R. Ambaliga Bharathi Kavithai",
-            title: "Impact of Advantages of Performance- Based Budgeting in Optimizing Financial Planning and Management",
-            type: "Utility Patent",
-            appNo: "E-12/1636/2026/CHE",
-            date: "2/6/2026",
-            status: "Published"
           }
         ]
       }

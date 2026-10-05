@@ -141,12 +141,12 @@ export const itStudentAchievements = [
   { sno: 137, name: "Priyadharshini D", event: "Nexus'25 Web Work", level: "National", award: "Participate", title: "Nexus'25 Web Work" }
 ];
 export const itFacultyAchievements = [
-  { sno: 1, name: 'Mrs. Lalithambikai S', event: 'International Conference', level: 'IEEE Scopus indexed', award: 'Accepted', title: 'A Federated Privatized Generative System for Smarter Image Integrity and Context-Tuned Tamper' },
-  { sno: 2, name: 'Mrs. Lalithambikai S', event: 'International Conference', level: 'IEEE Scopus indexed', award: 'Accepted', title: 'Self-learning cognitive digital twin network of autonomous risk intelligence and predictive fraud protection in next gen banking' },
-  { sno: 3, name: 'Mrs. Kalaiselvi S', event: 'International Conference', level: 'IEEE Scopus indexed', award: 'Published', title: 'Blockchain-Enabled AI for Pest Prediction' },
-  { sno: 4, name: 'Mrs. Kalaiselvi S', event: 'International Conference', level: 'IEEE Scopus indexed', award: 'Accepted', title: 'A Federated Privatized Generative System for Smarter Image Integrity and Context-Tuned Tamper' },
-  { sno: 5, name: 'Mrs. Rubigha M AP/IT', event: 'International Conference', level: 'IEEE Scopus indexed', award: 'Published', title: 'Blockchain-Enabled AI for Pest Prediction in Bamboo Rice Farming' },
-  { sno: 6, name: 'Mrs. Rubigha M AP/IT', event: 'International Conference', level: 'IEEE Scopus indexed', award: 'Accepted', title: 'A Federated Privatized Generative System for Smarter Image Integrity and Context-Tuned Tamper' }
+  { sno: 1, name: 'Mrs. Lalithambikai S\nAP/IT', event: 'International Conference', level: 'IEEE Scopus indexed', award: 'Accepted', title: 'A Federated Privatized Generative System for Smarter Image Integrity and Context-Tuned Tamper' },
+  { sno: 2, name: 'Mrs. Lalithambikai S\nAP/IT', event: 'International Conference', level: 'IEEE Scopus indexed', award: 'Accepted', title: 'Self-learning cognitive digital twin network of autonomous risk intelligence and predictive fraud protection in next gen banking' },
+  { sno: 3, name: 'Mrs. Kalaiselvi S\nAP/IT', event: 'International Conference', level: 'IEEE Scopus indexed', award: 'Published', title: 'Blockchain-Enabled AI for Pest Prediction' },
+  { sno: 4, name: 'Mrs. Kalaiselvi S\nAP/IT', event: 'International Conference', level: 'IEEE Scopus indexed', award: 'Accepted', title: 'A Federated Privatized Generative System for Smarter Image Integrity and Context-Tuned Tamper' },
+  { sno: 5, name: 'Mrs. Rubigha M\nAP/IT', event: 'International Conference', level: 'IEEE Scopus indexed', award: 'Published', title: 'Blockchain-Enabled AI for Pest Prediction in Bamboo Rice Farming' },
+  { sno: 6, name: 'Mrs. Rubigha M\nAP/IT', event: 'International Conference', level: 'IEEE Scopus indexed', award: 'Accepted', title: 'A Federated Privatized Generative System for Smarter Image Integrity and Context-Tuned Tamper' }
 ];
 export const itStudentAwards = [
   { sno: 1, name: "Sahul Hameed Dhameem M\n(III Year B.Tech IT)", event: "Gravito Hacks", level: "National", award: "Winner – Cash Award ₹15,000", title: "Hackathon" },

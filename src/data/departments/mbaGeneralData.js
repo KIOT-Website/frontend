@@ -67,17 +67,6 @@ export const mbaGeneralData = {
     ],
     labs: [
       {
-        name: 'Industrial Linked Laboratories / COEs',
-        equipments: [
-          'CRM and HRM - ZOHO',
-          'Japanese Language Centre - iTokyo'
-        ],
-        icon: Building2
-      },
-
-      
-
-      {
         name: "Data Analysis and Business Modeling Lab",
         icon: Cpu,
         equipments: [

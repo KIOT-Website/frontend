@@ -2373,7 +2373,7 @@ export default function CourseDetailPage({ overrides }) {
                               <div>
                                 <div className="flex items-center gap-3 mb-6">
                                   <div className="w-1.5 h-6 bg-[#ffc107] rounded-full" />
-                                  <h4 className="text-[14px] font-bold font-graphik text-[#64779F] tracking-[0.1em] uppercase">
+                                  <h4 className="text-[17px] md:text-[18px] font-bold font-graphik text-[#224292] tracking-wide">
                                     {activeLab.name === 'Industrial Linked Laboratories / COEs' ? 'Industrial Collaborations & Programs' : 'Technical Inventory & Specifications'}
                                   </h4>
                                 </div>
@@ -2393,15 +2393,15 @@ export default function CourseDetailPage({ overrides }) {
                                         <div className="flex-1 font-graphik">
                                           {hasColon && label ? (
                                             <div>
-                                              <span className="text-[11px] font-bold text-[#224292] uppercase tracking-wider block mb-1">
+                                              <span className="text-[13px] md:text-[14px] font-bold text-[#224292] uppercase tracking-wide block mb-1">
                                                 {label}
                                               </span>
-                                              <span className="text-[14px] font-medium text-slate-700 leading-relaxed block">
+                                              <span className="text-[14px] font-normal text-slate-600 leading-relaxed block">
                                                 {value}
                                               </span>
                                             </div>
                                           ) : (
-                                            <span className="text-[14px] font-medium text-slate-700 leading-snug">
+                                            <span className="text-[14px] font-normal text-slate-600 leading-snug">
                                               {item}
                                             </span>
                                           )}
@@ -2499,11 +2499,11 @@ export default function CourseDetailPage({ overrides }) {
                                           <div className="flex-1 font-graphik">
                                             {hasColon && label ? (
                                               <div>
-                                                <span className="text-[10px] font-bold text-[#224292] uppercase tracking-wider block mb-0.5">{label}</span>
-                                                <span className="text-[13px] font-medium text-slate-700 leading-snug">{value}</span>
+                                                <span className="text-[12px] font-bold text-[#224292] uppercase tracking-wide block mb-0.5">{label}</span>
+                                                <span className="text-[13px] font-normal text-slate-600 leading-snug">{value}</span>
                                               </div>
                                             ) : (
-                                              <span className="text-[13px] font-medium text-slate-700 leading-snug">{item}</span>
+                                              <span className="text-[13px] font-normal text-slate-600 leading-snug">{item}</span>
                                             )}
                                           </div>
                                         </div>
@@ -3539,7 +3539,7 @@ function AchievementSection({ courseId, courseName }) {
                       <td className="px-4 py-3.5 text-center text-sm font-bold text-[#224292]">{displayIndex}</td>
                       <td className="px-5 py-3.5">
                         {(() => {
-                          const lines = typeof item.name === 'string' ? item.name.split('\n').filter(Boolean) : [item.name];
+                          const lines = typeof item.name === 'string' ? item.name.replace(/\\n/g, '\n').split('\n').filter(Boolean) : [item.name];
                           const studentName = lines[0];
                           const studentMeta = lines.slice(1).join(' • ');
 
@@ -3657,25 +3657,25 @@ function AchievementSection({ courseId, courseName }) {
           animate={{ opacity: 1, y: 0 }}
           className="bg-white rounded-2xl overflow-x-auto shadow-xl shadow-black/[0.04] border border-slate-200"
         >
-          <table className="w-full text-left border-collapse">
+          <table className={`w-full text-left border-collapse ${(courseId === 'mba-iev' || courseId === 'mba-general') ? 'table-fixed' : ''}`}>
             <thead>
               {courseId === 'mba-iev' || courseId === 'mba-general' ? (
                 <tr className="bg-[#224292] text-white">
-                  <th className="px-4 py-4 text-[11px] font-semibold uppercase tracking-widest text-center whitespace-nowrap">S.No</th>
-                  <th className="px-4 py-4 text-[11px] font-semibold uppercase tracking-widest whitespace-nowrap">Name of the Faculty</th>
-                  <th className="px-4 py-4 text-[11px] font-semibold uppercase tracking-widest whitespace-nowrap">Designation</th>
-                  <th className="px-4 py-4 text-[11px] font-semibold uppercase tracking-widest whitespace-nowrap">Name of the Acheivements / Award</th>
-                  <th className="px-4 py-4 text-[11px] font-semibold uppercase tracking-widest whitespace-nowrap">Date of receiving the award</th>
-                  <th className="px-4 py-4 text-[11px] font-semibold uppercase tracking-widest whitespace-nowrap">Issued by</th>
-                  <th className="px-4 py-4 text-[11px] font-semibold uppercase tracking-widest whitespace-nowrap">District/ Other State/ National</th>
-                  <th className="px-4 py-4 text-[11px] font-semibold uppercase tracking-widest whitespace-nowrap">With State/ Outside State</th>
+                  <th className="w-[5%] px-2.5 py-3.5 text-[10.5px] font-bold uppercase tracking-wider text-center">S.No</th>
+                  <th className="w-[14%] px-3 py-3.5 text-[10.5px] font-bold uppercase tracking-wider">Name of the Faculty</th>
+                  <th className="w-[10%] px-2.5 py-3.5 text-[10.5px] font-bold uppercase tracking-wider">Designation</th>
+                  <th className="w-[24%] px-3 py-3.5 text-[10.5px] font-bold uppercase tracking-wider">Name of the Achievement / Award</th>
+                  <th className="w-[10%] px-2.5 py-3.5 text-[10.5px] font-bold uppercase tracking-wider text-center">Date of receiving the award</th>
+                  <th className="w-[17%] px-3 py-3.5 text-[10.5px] font-bold uppercase tracking-wider">Issued by</th>
+                  <th className="w-[10%] px-2.5 py-3.5 text-[10.5px] font-bold uppercase tracking-wider text-center">District / State / National</th>
+                  <th className="w-[10%] px-2.5 py-3.5 text-[10.5px] font-bold uppercase tracking-wider text-center">With State / Outside State</th>
                 </tr>
               ) : (
                 <tr className="bg-[#224292] text-white">
                   <th className="px-4 py-4 text-[11px] font-semibold uppercase tracking-widest text-center whitespace-nowrap">S.No</th>
                   <th className="px-5 py-4 text-[11px] font-semibold uppercase tracking-widest whitespace-nowrap">Achiever Name and Designation</th>
                   <th className="px-4 py-4 text-[11px] font-semibold uppercase tracking-widest whitespace-nowrap">Name of the Event / Achievement</th>
-                  {(courseId === 'btech-aids' || courseId === 'be-cse' || courseId === 'be-ece' || courseId === 'be-civil' || courseId === 'be-ecx' || courseId === 'be-ecm') && (
+                  {(courseId === 'btech-aids' || courseId === 'be-cse' || courseId === 'be-ece' || courseId === 'be-civil' || courseId === 'be-ecx' || courseId === 'be-ecm' || courseId === 'btech-it') && (
                     <th className="px-4 py-4 text-[11px] font-semibold uppercase tracking-widest text-center whitespace-nowrap">Level</th>
                   )}
                   <th className="px-4 py-4 text-[11px] font-semibold uppercase tracking-widest whitespace-nowrap">Distinction / Award</th>
@@ -3698,14 +3698,14 @@ function AchievementSection({ courseId, courseName }) {
                     )}
                     {courseId === 'mba-iev' || courseId === 'mba-general' ? (
                       <tr className={`group transition-colors ${idx % 2 === 0 ? 'bg-black/[0.02]' : 'bg-transparent'} hover:bg-[#ffc107]/5 border-t border-slate-100`}>
-                        <td className="px-4 py-3 text-center text-sm font-bold text-[#224292] whitespace-nowrap">{displayIndex}</td>
-                        <td className="px-4 py-3 text-sm font-semibold text-slate-800 whitespace-nowrap">{item.name}</td>
-                        <td className="px-4 py-3 text-sm text-slate-600 whitespace-nowrap">{item.designation}</td>
-                        <td className="px-4 py-3 text-sm text-slate-700 whitespace-pre-line">{item.achievement}</td>
-                        <td className="px-4 py-3 text-sm text-slate-600 whitespace-nowrap">{item.date}</td>
-                        <td className="px-4 py-3 text-sm text-slate-600 whitespace-pre-line">{item.issuedBy}</td>
-                        <td className="px-4 py-3 text-sm text-slate-600 whitespace-nowrap">{item.districtOrNational}</td>
-                        <td className="px-4 py-3 text-sm text-slate-600 whitespace-nowrap">{item.stateStatus}</td>
+                        <td className="px-2.5 py-3.5 text-center text-sm font-bold text-[#224292] align-top">{displayIndex}</td>
+                        <td className="px-3 py-3.5 text-sm font-bold text-slate-800 break-words align-top">{item.name}</td>
+                        <td className="px-2.5 py-3.5 text-xs text-slate-600 font-medium break-words align-top">{item.designation}</td>
+                        <td className="px-3 py-3.5 text-sm text-slate-700 whitespace-pre-line leading-relaxed break-words align-top">{item.achievement}</td>
+                        <td className="px-2.5 py-3.5 text-xs text-slate-600 font-medium text-center break-words align-top">{item.date}</td>
+                        <td className="px-3 py-3.5 text-xs text-slate-600 leading-relaxed whitespace-pre-line break-words align-top">{item.issuedBy}</td>
+                        <td className="px-2.5 py-3.5 text-xs text-slate-600 font-medium text-center break-words align-top">{item.districtOrNational}</td>
+                        <td className="px-2.5 py-3.5 text-xs text-slate-600 font-medium text-center break-words align-top">{item.stateStatus}</td>
                       </tr>
                     ) : (
                       <tr className={`group transition-colors ${idx % 2 === 0 ? 'bg-black/[0.02]' : 'bg-transparent'} hover:bg-[#ffc107]/5 border-t border-slate-100`}>
@@ -3733,7 +3733,7 @@ function AchievementSection({ courseId, courseName }) {
                           })()}
                         </td>
                         <td className="px-4 py-3.5 text-sm text-slate-600 whitespace-pre-line">{item.event}</td>
-                        {(courseId === 'btech-aids' || courseId === 'be-cse' || courseId === 'be-ece' || courseId === 'be-civil' || courseId === 'be-ecx' || courseId === 'be-ecm') && (
+                        {(courseId === 'btech-aids' || courseId === 'be-cse' || courseId === 'be-ece' || courseId === 'be-civil' || courseId === 'be-ecx' || courseId === 'be-ecm' || courseId === 'btech-it') && (
                           <td className="px-4 py-3.5 text-center">
                             <span className={`inline-block px-3 py-1 rounded-lg text-[10px] font-bold tracking-wide whitespace-nowrap ${levelColor(item.level)}`}>
                               {item.level}

@@ -688,8 +688,8 @@ const Header = () => {
                                 className="group/subitem relative flex items-center gap-4 px-4 py-2.5 mb-1 last:mb-0 rounded-xl bg-transparent hover:bg-[#224292] transition-all duration-300"
                               >
                                 {sub.icon && (
-                                  <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-[#224292]/5 group-hover/subitem:bg-white/20 transition-colors">
-                                    <sub.icon size={16} className="text-[#224292] group-hover/subitem:text-white transition-colors" />
+                                  <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-[#224292]/5 group-hover/subitem:bg-[#ffc107] transition-all duration-300">
+                                    <sub.icon size={16} className="text-[#224292] group-hover/subitem:text-[#224292] transition-colors" />
                                   </div>
                                 )}
                                 <span className="text-[14px] font-semibold text-[#64779F] group-hover/subitem:text-white transition-colors">{sub.name}</span>
@@ -892,7 +892,7 @@ const Header = () => {
                                          <div className="flex items-center gap-4">
                                            {sub.icon && (
                                              <div className={`w-8 h-8 rounded-lg flex items-center justify-center shrink-0 border transition-all ${
-                                                activeSubDropdown === sub.name ? 'bg-[#224292] border-[#224292] text-white' : 'bg-white/80 border-[#224292]/5 text-[#224292]'
+                                                activeSubDropdown === sub.name ? 'bg-[#ffc107] border-[#ffc107] text-[#224292]' : 'bg-white/80 border-[#224292]/5 text-[#224292] group-hover/subitem:bg-[#ffc107] group-hover/subitem:border-[#ffc107]'
                                              }`}>
                                                <sub.icon size={14} />
                                              </div>

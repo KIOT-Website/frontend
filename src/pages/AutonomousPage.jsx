@@ -29,6 +29,7 @@ const acm05 = '/assets/academics/Academic Council/ACM-05-MOM.pdf'
 const acm06 = '/assets/academics/Academic Council/ACM-6-MOM.pdf'
 const acm07 = '/assets/academics/Academic Council/ACM-7-MOM.pdf'
 const acm08 = '/assets/academics/Academic Council/ACM-8-MOM.pdf'
+const acm09 = '/assets/academics/Academic Council/ACM-09-MOM.pdf'
 import campusImg from '../assets/main/indian_campus_hero.webp'
 import sixLegImg from '../assets/academics/6 LEG Model.jpg'
 import autonoms5 from '../assets/Admissions/autonoms5.png'
@@ -48,10 +49,10 @@ const aicte12_13 = '/assets/idea lap/approvels/AICTE-2012-13.pdf'
 const aicte11_12 = '/assets/idea lap/approvels/AICTE-2011-12.pdf'
 
 // Academic Regulations
-const beBtechReg = '/assets/Academic Regulations/BE_BTech_R2023_V5.pdf'
-const meMtechMcaReg = '/assets/Academic Regulations/ME_MTech_MCA_R2023_V4.pdf'
-const mbaReg = '/assets/Academic Regulations/MBA_R2023_V4.pdf'
-const mbaIevReg = '/assets/Academic Regulations/MBA_IEV_R2024_V3.pdf'
+const beBtechReg = '/assets/Academic Regulations/B.E.B.Tech_R2023  V6_16.05.2026.pdf'
+const meMtechMcaReg = '/assets/Academic Regulations/M.E M.Tech MCA R2023 version 6 (16.05.2026).pdf'
+const mbaReg = '/assets/Academic Regulations/MBA R2023_ V5 wef 16.05.2026.pdf'
+const mbaIevReg = '/assets/Academic Regulations/MBA(IEV) R2024 _V4 wef 16.05.2026.pdf'
 
 
 // Import Curriculum & Syllabus PDFs
@@ -247,7 +248,7 @@ const AutonomousPage = () => {
                                     : 'bg-[#ffc107] hover:bg-white text-white hover:text-[#224292]'
                                 }`}
                             >
-                                <span className="text-[9px] font-black uppercase tracking-widest text-center leading-tight">{tab.name}</span>
+                                <span className="text-[10px] font-bold text-center leading-tight">{tab.name}</span>
                             </button>
                         ))}
                     </div>
@@ -259,28 +260,28 @@ const AutonomousPage = () => {
                 <div className="flex flex-col lg:flex-row gap-8 lg:gap-12 items-start">
                     
                     {/* Desktop Sidebar Tabs - Left Side (Visible only on lg and up) */}
-                    <div className="hidden lg:block w-[300px] shrink-0 sticky top-[120px] self-start bg-white rounded-2xl border border-slate-200/80 shadow-lg shadow-slate-900/5 overflow-hidden z-20">
+                    <div className="hidden lg:block w-[320px] shrink-0 sticky top-[120px] self-start bg-white rounded-2xl border border-slate-200 shadow-lg shadow-slate-900/5 overflow-hidden z-20">
                         {/* Blue Header Bar */}
                         <div className="bg-[#18357a] px-5 py-4 text-white border-b border-[#18357a]">
-                            <h1 className="text-lg font-bold text-white uppercase tracking-wider">Autonomous</h1>
-                            <p className="text-[10px] font-semibold text-[#ffc107] uppercase tracking-widest mt-0.5">Academic Autonomy</p>
+                            <h2 className="text-xl font-bold text-white tracking-wide">Academic Autonomy</h2>
                         </div>
                         
-                        <div className="p-3 flex flex-col gap-1.5">
+                        <div className="p-3.5 flex flex-col gap-2">
                             {tabs.map((tab) => {
                                 const IconComponent = tab.icon;
+                                const isActive = activeTab === tab.id;
                                 return (
                                     <button
                                         key={tab.id}
                                         onClick={() => handleTabChange(tab.id)}
-                                        className={`flex items-center gap-2.5 w-full px-3.5 py-2.5 rounded-xl border transition-all text-left group cursor-pointer ${
-                                            activeTab === tab.id 
-                                            ? 'bg-[#18357a] text-white border-[#18357a] shadow-md shadow-[#18357a]/20' 
-                                            : 'bg-slate-50/60 hover:bg-slate-100/80 text-slate-700 hover:text-[#18357a] border-slate-100 hover:border-[#18357a]/20'
+                                        className={`flex items-center gap-3 w-full px-4 py-3 rounded-xl border transition-all text-left group cursor-pointer ${
+                                            isActive 
+                                            ? 'bg-[#ffc107] text-[#18357a] border-[#ffc107] shadow-md shadow-[#ffc107]/20 font-extrabold' 
+                                            : 'bg-white hover:bg-slate-50 text-black hover:text-[#18357a] border-slate-200 hover:border-[#ffc107]/50 shadow-xs'
                                         }`}
                                     >
-                                        <IconComponent size={16} className={activeTab === tab.id ? 'text-[#ffc107]' : 'text-slate-400 group-hover:text-[#18357a]'} />
-                                        <span className="text-[11px] font-bold uppercase tracking-wider leading-tight">{tab.name}</span>
+                                        <IconComponent size={18} className="text-[#18357a] shrink-0" />
+                                        <span className={`text-[13px] font-bold tracking-normal leading-tight ${isActive ? 'text-[#18357a]' : 'text-black'}`}>{tab.name}</span>
                                     </button>
                                 );
                             })}
@@ -589,6 +590,7 @@ const AutonomousPage = () => {
                                                                     { no: 'ACM-06', date: '23.06.2025', link: acm06 },
                                                                     { no: 'ACM-07', date: '11.10.2025', link: acm07 },
                                                                     { no: 'ACM-08', date: '15.12.2025', link: acm08 },
+                                                                    { no: 'ACM-09', date: '16.05.2026', link: acm09 },
                                                                 ].map((row, index) => (
                                                                     <tr key={index} className="odd:bg-white even:bg-[#f4f6fa] border-b border-slate-200/70 hover:bg-slate-100/80 transition-colors">
                                                                         <td className="py-3 px-6 text-slate-700 text-center font-medium">{row.no}</td>
