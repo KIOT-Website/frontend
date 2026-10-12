@@ -26,6 +26,7 @@ import {
 import { useNavigate } from 'react-router-dom'
 import openImage from '../assets/iStart/open.JPG'
 import kiotRirPdf from '../assets/KIOT_RIR.pdf'
+import SEO from '../components/Common/SEO'
 
 const ResearchPage = () => {
     const navigate = useNavigate()
@@ -206,6 +207,14 @@ const ResearchPage = () => {
 
     return (
         <div className="min-h-screen bg-slate-50/30 font-sans">
+            <SEO 
+                title="Research & Innovation | Centers of Excellence, Patents & Publications"
+                description="Explore research initiatives, sponsored projects, patents, and faculty publications at Knowledge Institute of Technology (KIOT) Salem."
+                keywords="KIOT Research, Innovation Centers Salem, Patents KIOT, Engineering Research Publications, AICTE IDEA Lab Research"
+                breadcrumbs={[
+                    { name: 'Research & Innovation', url: '/research-innovation/research' }
+                ]}
+            />
             {/* Hero Section */}
             <div className="relative bg-[#224292] pt-6 md:pt-10 pb-12 overflow-hidden rounded-b-[2rem] md:rounded-b-[3rem] font-graphik mb-8">
                 {/* Background decorative circles */}

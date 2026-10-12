@@ -2590,68 +2590,166 @@ export default function CourseDetailPage({ overrides }) {
 
                   {/* SUB-TAB 1: FUNDED PROJECTS */}
                   {effectiveResearchSubTab === 'Funded Projects' && hasFundedProjects && (
-                  <div className="space-y-6">
-                    <div className="bg-white rounded-2xl border border-[#E5EDF8] shadow-2xl shadow-blue-900/5 overflow-hidden">
-                      <div className="bg-[#224292] px-8 py-5 flex items-center justify-between">
-                        <h3 className="text-white font-bold font-graphik text-lg tracking-tight">Funded & Sponsored Research Projects</h3>
-                        <span className="text-[11px] font-bold text-[#ffc107] bg-white/10 px-3 py-1 rounded-full border border-white/20 uppercase tracking-widest font-graphik">Research Grants</span>
-                      </div>
-
-                      {course.fundedProjects && course.fundedProjects.length > 0 ? (
-                        <div className="overflow-x-auto">
-                          <table className="w-full text-left border-collapse">
-                            <thead>
-                              <tr className="bg-slate-50 border-b border-slate-100">
-                                <th className="px-5 py-4 text-[11px] font-black text-[#224292] uppercase tracking-widest font-graphik">S.No</th>
-                                <th className="px-6 py-4 text-[11px] font-black text-[#224292] uppercase tracking-widest font-graphik">Name</th>
-                                <th className="px-6 py-4 text-[11px] font-black text-[#224292] uppercase tracking-widest font-graphik">Name of the Event / Achievement</th>
-                                <th className="px-6 py-4 text-[11px] font-black text-[#224292] uppercase tracking-widest font-graphik">Level</th>
-                                <th className="px-6 py-4 text-[11px] font-black text-[#224292] uppercase tracking-widest font-graphik">Distinction / Award</th>
-                                <th className="px-6 py-4 text-[11px] font-black text-[#224292] uppercase tracking-widest font-graphik">Title</th>
-                              </tr>
-                            </thead>
-                            <tbody className="divide-y divide-slate-100">
-                              {course.fundedProjects.map((proj, pIdx) => (
-                                <tr key={pIdx} className="hover:bg-blue-50/30 transition-colors">
-                                  <td className="px-5 py-5 text-xs font-bold text-[#224292] font-graphik">{proj.sno || pIdx + 1}</td>
-                                  <td className="px-6 py-5">
-                                    <p className="text-[13px] font-bold text-black font-graphik leading-tight">{proj.name || proj.faculty || proj.investigator || 'Department Faculty'}</p>
-                                  </td>
-                                  <td className="px-6 py-5">
-                                    <span className="text-[11px] font-bold font-graphik text-[#224292] bg-blue-50 px-2.5 py-1 rounded-md border border-blue-100">{proj.event || proj.agency || proj.sponsor || 'Research Project'}</span>
-                                  </td>
-                                  <td className="px-6 py-5 text-xs font-semibold text-slate-700 font-graphik whitespace-nowrap">{proj.level || proj.period || proj.year || '-'}</td>
-                                  <td className="px-6 py-5">
-                                    <span className={`text-[11px] font-bold font-graphik px-2.5 py-1 rounded-md border ${
-                                      (proj.distinction || proj.status || proj.award) === 'Published'
-                                        ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
-                                        : (proj.distinction || proj.status || proj.award) === 'Accepted'
-                                        ? 'bg-amber-50 text-amber-700 border-amber-200'
-                                        : 'bg-blue-50 text-[#224292] border-blue-200'
-                                    }`}>
-                                      {proj.distinction || proj.status || proj.award || (proj.amount ? (proj.amount.startsWith('₹') ? proj.amount : `₹ ${proj.amount}`) : 'Sanctioned')}
-                                    </span>
-                                  </td>
-                                  <td className="px-6 py-5">
-                                    <p className="text-[13px] font-medium text-black font-graphik leading-snug max-w-md">{proj.title}</p>
-                                  </td>
-                                </tr>
-                              ))}
-                            </tbody>
-                          </table>
-                        </div>
-                      ) : (
-                        <div className="p-10 text-center bg-slate-50/50">
-                          <div className="w-14 h-14 rounded-2xl bg-blue-100 text-[#224292] flex items-center justify-center mx-auto mb-4 shadow-sm">
-                            <Coins size={28} />
+                  <div className="space-y-8">
+                    {course.fundedProjectSections && course.fundedProjectSections.length > 0 ? (
+                      course.fundedProjectSections.map((sec, secIdx) => (
+                        <div key={secIdx} className="bg-white rounded-2xl border border-[#E5EDF8] shadow-2xl shadow-blue-900/5 overflow-hidden">
+                          <div className="bg-[#224292] px-6 md:px-8 py-4.5 flex flex-wrap items-center justify-between gap-3">
+                            <h3 className="text-white font-bold font-graphik text-base md:text-lg tracking-tight">{sec.title}</h3>
+                            {sec.badge && (
+                              <span className="text-[11px] font-bold text-[#ffc107] bg-white/10 px-3 py-1 rounded-full border border-white/20 uppercase tracking-widest font-graphik">
+                                {sec.badge}
+                              </span>
+                            )}
                           </div>
-                          <h4 className="text-lg font-bold text-[#224292] font-graphik mb-2">Department Research Grants & Funded Projects</h4>
-                          <p className="text-xs md:text-sm text-slate-600 font-medium font-graphik max-w-xl mx-auto leading-relaxed">
-                            Faculty members actively secure sponsored research grants from government funding bodies including DST, AICTE, MSME, TNSCST, MHRD, and CSIR.
-                          </p>
+                          <div className="overflow-x-auto">
+                            <table className="w-full text-left border-collapse">
+                              <thead>
+                                <tr className="bg-slate-50 border-b border-slate-100">
+                                  {sec.headers.map((h, hIdx) => (
+                                    <th key={hIdx} className="px-5 py-4 text-[11px] font-black text-[#224292] uppercase tracking-widest font-graphik whitespace-nowrap">
+                                      {h}
+                                    </th>
+                                  ))}
+                                </tr>
+                              </thead>
+                              <tbody className="divide-y divide-slate-100">
+                                {sec.data.map((row, rIdx) => (
+                                  <tr key={rIdx} className="hover:bg-blue-50/30 transition-colors">
+                                    <td className="px-5 py-5 text-xs font-bold text-[#224292] font-graphik whitespace-nowrap">{row.sno || rIdx + 1}</td>
+                                    {sec.type === 'govt' && (
+                                      <>
+                                        <td className="px-6 py-5">
+                                          <span className="text-[12px] font-bold text-[#224292] font-graphik bg-blue-50/80 px-2.5 py-1 rounded-md border border-blue-100/80 inline-block">
+                                            {row.scheme}
+                                          </span>
+                                        </td>
+                                        <td className="px-6 py-5">
+                                          <p className="text-[13px] font-medium text-slate-800 font-graphik">{row.agency}</p>
+                                        </td>
+                                        <td className="px-6 py-5">
+                                          <p className="text-[13px] font-semibold text-black font-graphik leading-snug max-w-md">{row.title}</p>
+                                        </td>
+                                        <td className="px-6 py-5 whitespace-nowrap">
+                                          <span className="text-[12px] font-bold text-emerald-700 font-mono bg-emerald-50 px-2.5 py-1 rounded-md border border-emerald-200">
+                                            {row.amount}
+                                          </span>
+                                        </td>
+                                        <td className="px-6 py-5 text-xs font-semibold text-slate-700 font-graphik whitespace-nowrap">{row.year}</td>
+                                      </>
+                                    )}
+                                    {sec.type === 'industry' && (
+                                      <>
+                                        <td className="px-6 py-5">
+                                          <p className="text-[13px] font-bold text-[#224292] font-graphik">{row.industry}</p>
+                                        </td>
+                                        <td className="px-6 py-5 whitespace-nowrap">
+                                          <span className="text-[11px] font-bold text-indigo-800 bg-indigo-50 px-2.5 py-1 rounded-md border border-indigo-100 inline-block">
+                                            {row.type}
+                                          </span>
+                                        </td>
+                                        <td className="px-6 py-5">
+                                          <p className="text-[13px] font-semibold text-black font-graphik leading-snug max-w-md">{row.title}</p>
+                                        </td>
+                                        <td className="px-6 py-5 whitespace-nowrap">
+                                          <span className="text-[12px] font-bold text-emerald-700 font-mono bg-emerald-50 px-2.5 py-1 rounded-md border border-emerald-200">
+                                            {row.amount}
+                                          </span>
+                                        </td>
+                                        <td className="px-6 py-5 text-xs font-semibold text-slate-700 font-graphik whitespace-nowrap">{row.year}</td>
+                                      </>
+                                    )}
+                                    {sec.type === 'society' && (
+                                      <>
+                                        <td className="px-6 py-5">
+                                          <span className="text-[12px] font-bold text-[#224292] font-graphik bg-blue-50/80 px-2.5 py-1 rounded-md border border-blue-100/80 inline-block">
+                                            {row.scheme}
+                                          </span>
+                                        </td>
+                                        <td className="px-6 py-5">
+                                          <p className="text-[13px] font-medium text-slate-800 font-graphik">{row.agency}</p>
+                                        </td>
+                                        <td className="px-6 py-5">
+                                          <p className="text-[13px] font-semibold text-black font-graphik leading-snug max-w-md">{row.title}</p>
+                                        </td>
+                                        <td className="px-6 py-5 whitespace-nowrap">
+                                          <span className="text-[12px] font-bold text-emerald-700 font-mono bg-emerald-50 px-2.5 py-1 rounded-md border border-emerald-200">
+                                            {row.amount}
+                                          </span>
+                                        </td>
+                                        <td className="px-6 py-5 text-xs font-semibold text-slate-700 font-graphik whitespace-nowrap">{row.year}</td>
+                                      </>
+                                    )}
+                                  </tr>
+                                ))}
+                              </tbody>
+                            </table>
+                          </div>
                         </div>
-                      )}
-                    </div>
+                      ))
+                    ) : (
+                      <div className="bg-white rounded-2xl border border-[#E5EDF8] shadow-2xl shadow-blue-900/5 overflow-hidden">
+                        <div className="bg-[#224292] px-8 py-5 flex items-center justify-between">
+                          <h3 className="text-white font-bold font-graphik text-lg tracking-tight">Funded & Sponsored Research Projects</h3>
+                          <span className="text-[11px] font-bold text-[#ffc107] bg-white/10 px-3 py-1 rounded-full border border-white/20 uppercase tracking-widest font-graphik">Research Grants</span>
+                        </div>
+
+                        {course.fundedProjects && course.fundedProjects.length > 0 ? (
+                          <div className="overflow-x-auto">
+                            <table className="w-full text-left border-collapse">
+                              <thead>
+                                <tr className="bg-slate-50 border-b border-slate-100">
+                                  <th className="px-5 py-4 text-[11px] font-black text-[#224292] uppercase tracking-widest font-graphik">S.No</th>
+                                  <th className="px-6 py-4 text-[11px] font-black text-[#224292] uppercase tracking-widest font-graphik">Name</th>
+                                  <th className="px-6 py-4 text-[11px] font-black text-[#224292] uppercase tracking-widest font-graphik">Name of the Event / Achievement</th>
+                                  <th className="px-6 py-4 text-[11px] font-black text-[#224292] uppercase tracking-widest font-graphik">Level</th>
+                                  <th className="px-6 py-4 text-[11px] font-black text-[#224292] uppercase tracking-widest font-graphik">Distinction / Award</th>
+                                  <th className="px-6 py-4 text-[11px] font-black text-[#224292] uppercase tracking-widest font-graphik">Title</th>
+                                </tr>
+                              </thead>
+                              <tbody className="divide-y divide-slate-100">
+                                {course.fundedProjects.map((proj, pIdx) => (
+                                  <tr key={pIdx} className="hover:bg-blue-50/30 transition-colors">
+                                    <td className="px-5 py-5 text-xs font-bold text-[#224292] font-graphik">{proj.sno || pIdx + 1}</td>
+                                    <td className="px-6 py-5">
+                                      <p className="text-[13px] font-bold text-black font-graphik leading-tight">{proj.name || proj.faculty || proj.investigator || 'Department Faculty'}</p>
+                                    </td>
+                                    <td className="px-6 py-5">
+                                      <span className="text-[11px] font-bold font-graphik text-[#224292] bg-blue-50 px-2.5 py-1 rounded-md border border-blue-100">{proj.event || proj.agency || proj.sponsor || 'Research Project'}</span>
+                                    </td>
+                                    <td className="px-6 py-5 text-xs font-semibold text-slate-700 font-graphik whitespace-nowrap">{proj.level || proj.period || proj.year || '-'}</td>
+                                    <td className="px-6 py-5">
+                                      <span className={`text-[11px] font-bold font-graphik px-2.5 py-1 rounded-md border ${
+                                        (proj.distinction || proj.status || proj.award) === 'Published'
+                                          ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
+                                          : (proj.distinction || proj.status || proj.award) === 'Accepted'
+                                          ? 'bg-amber-50 text-amber-700 border-amber-200'
+                                          : 'bg-blue-50 text-[#224292] border-blue-200'
+                                      }`}>
+                                        {proj.distinction || proj.status || proj.award || (proj.amount ? (proj.amount.startsWith('₹') ? proj.amount : `₹ ${proj.amount}`) : 'Sanctioned')}
+                                      </span>
+                                    </td>
+                                    <td className="px-6 py-5">
+                                      <p className="text-[13px] font-medium text-black font-graphik leading-snug max-w-md">{proj.title}</p>
+                                    </td>
+                                  </tr>
+                                ))}
+                              </tbody>
+                            </table>
+                          </div>
+                        ) : (
+                          <div className="p-10 text-center bg-slate-50/50">
+                            <div className="w-14 h-14 rounded-2xl bg-blue-100 text-[#224292] flex items-center justify-center mx-auto mb-4 shadow-sm">
+                              <Coins size={28} />
+                            </div>
+                            <h4 className="text-lg font-bold text-[#224292] font-graphik mb-2">Department Research Grants & Funded Projects</h4>
+                            <p className="text-xs md:text-sm text-slate-600 font-medium font-graphik max-w-xl mx-auto leading-relaxed">
+                              Faculty members actively secure sponsored research grants from government funding bodies including DST, AICTE, MSME, TNSCST, MHRD, and CSIR.
+                            </p>
+                          </div>
+                        )}
+                      </div>
+                    )}
                   </div>
                 )}
 
@@ -2689,7 +2787,12 @@ export default function CourseDetailPage({ overrides }) {
                                     <span className="text-[11px] font-bold font-graphik text-[#224292] bg-amber-50 px-2.5 py-1 rounded-md border border-amber-200">{sproj.agency || 'TNSCST / Hackathon'}</span>
                                   </td>
                                   <td className="px-6 py-5">
-                                    <span className="text-[12px] font-bold text-emerald-700 font-mono">₹ {sproj.grant || sproj.amount || 'Funded'}</span>
+                                    <span className="text-[12px] font-bold text-emerald-700 font-mono">
+                                      {(() => {
+                                        const val = sproj.grant || sproj.amount || 'Funded';
+                                        return (typeof val === 'string' && (val.startsWith('₹') || val.startsWith('$'))) ? val : `₹ ${val}`;
+                                      })()}
+                                    </span>
                                   </td>
                                   <td className="px-6 py-5 text-xs font-medium text-slate-600 font-graphik whitespace-nowrap">{sproj.year || '2024-25'}</td>
                                 </tr>
@@ -2709,6 +2812,48 @@ export default function CourseDetailPage({ overrides }) {
                         </div>
                       )}
                     </div>
+
+                    {/* STUDENT PROJECT INNOVATIVE PROTOTYPES SHOWCASE */}
+                    {course.studentProjectInnovations && course.studentProjectInnovations.length > 0 && (
+                      <div className="bg-white rounded-2xl border border-[#E5EDF8] shadow-2xl shadow-blue-900/5 overflow-hidden">
+                        <div className="bg-[#224292] px-6 md:px-8 py-4.5 flex flex-wrap items-center justify-between gap-3">
+                          <h3 className="text-white font-bold font-graphik text-base md:text-lg tracking-tight">Student Innovative Prototypes</h3>
+                          <span className="text-[11px] font-bold text-[#ffc107] bg-white/10 px-3 py-1 rounded-full border border-white/20 uppercase tracking-widest font-graphik">
+                            {course.studentProjectInnovations.length} Prototypes
+                          </span>
+                        </div>
+
+                        <div className="p-6 md:p-8 bg-slate-50/50">
+                          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                            {course.studentProjectInnovations.map((item, idx) => (
+                              <div
+                                key={item.id || idx}
+                                className="group bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col hover:-translate-y-1"
+                              >
+                                <div className="h-56 bg-slate-100/80 overflow-hidden relative flex items-center justify-center p-3">
+                                  <img
+                                    src={item.image}
+                                    alt={item.title}
+                                    className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-300"
+                                    loading="lazy"
+                                  />
+                                </div>
+                                <div className="p-4.5 bg-blue-50/50 border-t border-blue-100/80 flex-1 flex flex-col justify-between">
+                                  <h4 className="font-bold text-[#224292] font-graphik text-sm leading-snug mb-2.5">
+                                    {item.title}
+                                  </h4>
+                                  <div className="pt-2.5 border-t border-blue-200/50">
+                                    <p className="text-[11px] text-slate-700 font-medium font-graphik leading-relaxed">
+                                      {item.team}
+                                    </p>
+                                  </div>
+                                </div>
+                              </div>
+                            ))}
+                          </div>
+                        </div>
+                      </div>
+                    )}
                   </div>
                 )}
 

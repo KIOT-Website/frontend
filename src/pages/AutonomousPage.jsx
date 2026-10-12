@@ -8,6 +8,7 @@ import {
   ChevronDown, ChevronUp, Search, Filter
 } from 'lucide-react'
 import { Link } from 'react-router-dom'
+import SEO from '../components/Common/SEO'
 
 // PDF Resources — served from public/ NOT bundled as JS imports
 const ugcFile = '/assets/resources/UGC-CONFIRMENT.pdf'
@@ -208,6 +209,15 @@ const AutonomousPage = () => {
 
     return (
         <div className="min-h-screen bg-[#F8FAFC] font-graphik text-[#1a1a1a]">
+            <SEO 
+                title="Academic Autonomy | Regulations, Curriculum & Syllabi"
+                description="Explore Academic Autonomy at Knowledge Institute of Technology (KIOT) Salem: CBCS system, AICTE approvals, Board of Studies (BoS), Academic Council, and regulation syllabi."
+                keywords="KIOT Autonomy, Academic Regulations, CBCS Salem, KIOT Curriculum, Board of Studies, Academic Council MOM, AICTE Approval EOA"
+                breadcrumbs={[
+                    { name: 'Academics', url: '/academics/undergraduate' },
+                    { name: 'Autonomous', url: '/academics/autonomous' }
+                ]}
+            />
             {/* ─── HERO BANNER SECTION (DESKTOP: TITLE LEFT + IMAGE RIGHT TOUCHING END) ─── */}
             <div className="w-full bg-[#18357a] relative overflow-hidden border-b border-[#18357a]">
                 <div className="w-full px-0 lg:pl-12 xl:pl-16 lg:pr-0">

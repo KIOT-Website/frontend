@@ -13,6 +13,7 @@ import {
   Building
 } from 'lucide-react'
 import "./studentLife.css"
+import SEO from '../components/Common/SEO'
 
 import asset4 from '../assets/student life/Asset 4.webp'
 import asset5 from '../assets/student life/Asset 5.webp'
@@ -160,6 +161,16 @@ export default function PacePage() {
 
   return (
     <div className="min-h-screen bg-[#F8FAFC] pb-24 selection:bg-[#ffc107]/20">
+      <SEO 
+        title="PACE - Passionate Association of Civil Engineers"
+        description="PACE (Passionate Association of Civil Engineers) at Knowledge Institute of Technology (KIOT) organizes technical symposiums, BIM workshops, guest lectures, and student expos."
+        keywords="PACE KIOT, Civil Engineering Association, KIOT Salem Civil, BIM Workshops, CIVICON Symposium"
+        breadcrumbs={[
+          { name: 'Student Life', url: '/campus-life' },
+          { name: 'Associations', url: '/campus-life/department-associations' },
+          { name: 'PACE', url: '/campus-life/associations/pace' }
+        ]}
+      />
 
       {/* ─── HERO HEADER SECTION ─── */}
       <div

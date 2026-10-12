@@ -3,6 +3,8 @@ import { useParams, Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { ArrowLeft, FileText, Download, Building2, AlertCircle } from 'lucide-react'
 import { courseData } from '../data/courseData'
+import SEO from '../components/Common/SEO'
+import { generateCourseSchema } from '../utils/seoData'
 
 const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:8000'
 
@@ -45,8 +47,28 @@ const DepartmentPage = () => {
     fetchRecords()
   }, [departmentName])
 
+  const deptTitle = deptInfo?.title || `${departmentName} Department`
+  const deptDesc = deptInfo?.overview || `Explore academic programs, laboratory facilities, faculty, and placement achievements of the ${departmentName} Department at KIOT Salem.`
+  const courseSchema = deptInfo ? generateCourseSchema({
+    name: deptInfo.title,
+    description: deptInfo.overview,
+    courseCode: courseId,
+    degree: deptInfo.degree || 'Bachelor of Engineering',
+    duration: '4 Years'
+  }) : null
+
   return (
     <div className="min-h-screen bg-[#F8FAFC] pb-24 font-['Inter']">
+      <SEO 
+        title={`${deptTitle} | Department Programs & Placements`}
+        description={deptDesc}
+        keywords={`${departmentName} KIOT, Engineering in ${departmentName}, KIOT Placements ${departmentName}, Salem Engineering Admissions`}
+        schema={courseSchema}
+        breadcrumbs={[
+          { name: 'Academics', url: '/academics/undergraduate' },
+          { name: deptTitle, url: `/departments/${departmentName}` }
+        ]}
+      />
       {/* Dynamic Hero Header */}
       <div className="relative overflow-hidden group">
         {/* Background Image with Overlay */}

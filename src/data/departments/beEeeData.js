@@ -20,9 +20,16 @@ import eeeRekhaPImage from '../../assets/Faculity/eee/rekha_p.webp'
 import eeeSrinithiImage from '../../assets/Faculity/eee/srinithi.webp'
 import eeeHemalathaImage from '../../assets/Faculity/eee/hemalatha.webp'
 import eeeSuganImage from '../../assets/Faculity/eee/sugan.webp'
-import ilangkumaranImage from '../../assets/Faculity/me-ise/ilangkumaran.webp'
-import sureshkrishnaImage from '../../assets/Faculity/me-ise/sureshkrishna.webp'
 import eeeBanner from '../../assets/academics/departments/eee_banner.png'
+import droneProjectImg from '../../assets/eee/AI-Based Smart Drone.png'
+import coolerProjectImg from '../../assets/eee/Green Breeze Cooler.png'
+import trolleyProjectImg from '../../assets/eee/Smart Shopping Trolley.png'
+import soilProjectImg from '../../assets/eee/Soil Testing Kit.png'
+import weatherProjectImg from '../../assets/eee/Weather Monitoring Station.png'
+import attendanceProjectImg from '../../assets/eee/Automatic Students.png'
+import jacketProjectImg from '../../assets/eee/Defense Jacket (Soldier Health & Tracking System).png'
+import safetyWatchProjectImg from '../../assets/eee/Affordable Analog Safety.png'
+import energyMeterProjectImg from '../../assets/eee/Smart Energy Meter.png'
 
 export const beEeeData = {
   name: 'B.E Electrical & Electronics Engineering',
@@ -69,14 +76,11 @@ export const beEeeData = {
       { name: 'Ms. Srinithi P', designation: 'Assistant Professor', qualification: 'B.E. (EEE)., M.E. (EST)', specialization: 'Embedded System Technologies', phone: '9865327459', email: 'pseee@kiot.ac.in', rating: 4.5, association: 'Regular', image: eeeSrinithiImage },
       { name: 'Mr. Rajkumar M', designation: 'Assistant Professor', qualification: 'B.E. (EEE)., M.E. (PSE)', specialization: 'Power System Engineering', phone: '9842398035', email: 'mrkeee@kiot.ac.in', rating: 4.6, association: 'Regular', image: eeeRajkumarImage },
       { name: 'Ms. Andril Alagusabai', designation: 'Assistant Professor', qualification: 'B.E. (EEE)., M.E. (EST)', specialization: 'Embedded System Technologies', phone: '9994522894', email: 'aaeee@kiot.ac.in', rating: 4.6, association: 'Regular' },
-      { name: 'Dr. Ilangkumaran M', designation: 'Professor & Director - COE', qualification: 'B.E., M.E., Ph.D.', specialization: 'Industrial Engineering', experience: 'Teaching: 22.6 Years, Research: 13 Years', email: 'mikmech@kiot.ac.in', rating: 4.9, association: 'Regular', joiningDate: '31.12.2021', publications: 'IJ: 65, NJ: 04, IC: 15, NC: 03', image: ilangkumaranImage },
-      { name: 'Mr. Sureshkrishna G', designation: 'Assistant Professor', qualification: 'B.E., M.E.', specialization: 'Industrial Safety Engineering', experience: 'Teaching: 7.4 Years', email: 'gskmech@kiot.ac.in', rating: 4.5, association: 'Regular', joiningDate: '21.03.2025', image: sureshkrishnaImage },
       { name: 'Mr. Sakthimani Rajendran', designation: 'Associate Professor of Practice', qualification: 'M.E., Ph.D.', experience: 'Teaching: 14.0 Yrs.', specialization: 'Electrical Engineering', email: 'sakthimanirajendran@kiot.ac.in', rating: 4.8, association: 'Regular', joiningDate: '25.07.2024' },
       { name: 'Dr. Rekha S', designation: 'Professor - Chemistry & HOD - S&H', qualification: 'M.Sc., M.Phil., Ph.D.', experience: 'Teaching: 14.10 Yrs.', specialization: 'Electro Chemistry', email: 'srchem@kiot.ac.in', rating: 5.0, association: 'Regular', joiningDate: '12.07.2010', publications: 'IJ: 06 & IC: 01 & NC: 01', image: eeeRekhaSImage, category: 'S&H' },
       { name: 'Ms. Manjula K V', designation: 'Assistant Professor - English', qualification: 'M.A., M.Phil.', experience: 'Teaching: 7.0 Yrs.', specialization: 'Feminine Literature', email: 'kvmeng@kiot.ac.in', rating: 4.7, association: 'Regular', joiningDate: '01.06.2018', publications: 'NC: 02', image: eeeManjulaImage, category: 'S&H' },
       { name: 'Mr. Prasath M', designation: 'Assistant Professor - Maths', qualification: 'M.Sc., M.Phil.', experience: 'Teaching: 17.6 Yrs.', specialization: 'Operation Research', email: 'mpmat@kiot.ac.in', rating: 4.8, association: 'Regular', joiningDate: '20.06.2013', publications: 'NC: 01', image: eeePrasathMImage, category: 'S&H' },
       { name: 'Ms. Rajeswari B', designation: 'Assistant Professor - Maths', qualification: 'M.Sc., M.Phil.', experience: 'Teaching: 16.4 Yrs.', specialization: 'Boolean Algebra', email: 'brmat@kiot.ac.in', rating: 4.8, association: 'Regular', joiningDate: '06.06.2012', publications: 'NC: 0', image: eeeRajeswariImage, category: 'S&H' },
-      { name: 'Dr. Chitralekha N', designation: 'Professor - Physics', qualification: 'M.Sc, M.Phil, Ph.D. (Physics), M.Ed, M.Phil. (Education), SET (Physical Science)', experience: 'Teaching: 16.5 Yrs.', specialization: 'Ultrasonic and Spectroscopy', email: 'ncphy@kiot.ac.in', rating: 4.9, association: 'Regular', joiningDate: '01.08.2018', publications: 'IJ: 07, NJ: 01, IC: 05, NC: 02', category: 'S&H' },
       { name: 'Ms. Hemalatha Madhu', designation: 'Assistant Professor - English', qualification: 'B.A., M.A., M.Phil., NET.', specialization: 'English Literature', experience: 'Teaching: 5.0 Yrs.', email: 'mheng@kiot.ac.in', rating: 4.7, association: 'Regular', image: eeeHemalathaImage, category: 'S&H' },
       { name: 'Dr. Sugan S', designation: 'Associate Professor - Physics', qualification: 'B.Sc., M.Sc., Ph.D.', specialization: 'Physics Science', experience: 'Teaching: 5.0 Yrs.', publications: 'IJ: 05, IC: 03', rating: 4.8, association: 'Regular', image: eeeSuganImage, category: 'S&H' },
     ],
@@ -295,83 +299,240 @@ export const beEeeData = {
       }
     ],
     placementStats: { placed: '89%', avg: '4.2 LPA', top: '15 LPA', companies: '40+' },
+    fundedProjectSections: [
+      {
+        id: 'govt-grants',
+        type: 'govt',
+        title: 'I. Government R&D, Startup & Institutional Grants',
+        badge: 'Government Grants',
+        headers: ['Sl. No.', 'Funding Scheme / Grant Name', 'Funding Agency', 'Project Title', 'Amount Sanctioned', 'Academic Year'],
+        data: [
+          {
+            sno: 1,
+            scheme: 'DST Ignition Grant Scheme',
+            agency: 'Department of Science and Technology (DST)',
+            title: 'Funding to facilitate technological innovation and prototype development for student startup "DroneTribes".',
+            amount: '₹3,00,000',
+            year: 'AY 2025-26'
+          },
+          {
+            sno: 2,
+            scheme: 'AICTE-MODROBS',
+            agency: 'All India Council for Technical Education (AICTE)',
+            title: 'Modernization of the Power Electronics and Drives Laboratory with emphasis on e-Mobility powertrain design and testing.',
+            amount: '₹12,90,000',
+            year: 'AY 2024-25'
+          },
+          {
+            sno: 3,
+            scheme: 'AICTE Institutional Sponsor',
+            agency: 'All India Council for Technical Education (AICTE)',
+            title: 'Financial support for organizing 02 National Conferences and 02 Faculty Development Programs (FDPs).',
+            amount: '₹3,50,000',
+            year: 'AY 2024-25'
+          },
+          {
+            sno: 4,
+            scheme: 'IEI R&D Grant-in-Aid Scheme',
+            agency: 'The Institution of Engineers (India)',
+            title: 'UG R&D Project: "AI-Based Predictive Maintenance and Cotton Fiber Collection System Using Raspberry Pi for Spinning Mills".',
+            amount: '₹40,000',
+            year: 'AY 2026-27'
+          },
+          {
+            sno: 5,
+            scheme: 'TNSCST Student Project Scheme',
+            agency: 'Tamil Nadu State Council for Science and Technology (TNSCST)',
+            title: 'Student prototype design: "Defense Jacket - Soldier Health Monitoring and Position Tracking System".',
+            amount: '₹7,500',
+            year: 'AY 2022-23'
+          },
+          {
+            sno: 6,
+            scheme: 'TNSCST Student Project Scheme',
+            agency: 'Tamil Nadu State Council for Science and Technology (TNSCST)',
+            title: 'Research project: "Pure Spines".',
+            amount: '₹7,500',
+            year: 'AY 2021-22'
+          }
+        ]
+      },
+      {
+        id: 'industry-consultancy',
+        type: 'industry',
+        title: 'II. Industry-Sponsored Research & Consultancy Funding',
+        badge: 'Industry & Consultancy',
+        headers: ['Sl. No.', 'Sponsoring Industry / Organization', 'Type of Work', 'Project Title', 'Amount Generated', 'Academic Year'],
+        data: [
+          {
+            sno: 1,
+            industry: 'KS Consultancy / Landrotics Solutions Pvt. Ltd.',
+            type: 'Industrial Consultancy',
+            title: 'BLDC Motor Testing and Performance Analysis.',
+            amount: '₹1,61,945',
+            year: 'AY 2023-24'
+          },
+          {
+            sno: 2,
+            industry: 'Spintec Enterprises Private Limited',
+            type: 'Industrial Consultancy',
+            title: 'CNC machine Mechanical Product Quality Analyzer & Workstation Illumination and Noise Survey.',
+            amount: '₹1,53,400',
+            year: 'AY 2023-24'
+          },
+          {
+            sno: 3,
+            industry: 'Landrotics Solutions',
+            type: 'Sponsored Research',
+            title: 'Designing a Drone Thrust Analyzer.',
+            amount: '₹54,498',
+            year: 'AY 2023-24'
+          },
+          {
+            sno: 4,
+            industry: 'Sri Ayyanarappan Traders',
+            type: 'Industrial Energy Audit',
+            title: 'Energy Audit in Handloom Machines.',
+            amount: '₹50,000',
+            year: 'AY 2023-24'
+          },
+          {
+            sno: 5,
+            industry: 'Silicon Systems',
+            type: 'Sponsored Research',
+            title: 'Performance Analysis and Design enhancement of BLDC motor.',
+            amount: '₹50,000',
+            year: 'AY 2021-22'
+          },
+          {
+            sno: 6,
+            industry: 'United Spinning Mills',
+            type: 'Prototype Development',
+            title: 'Design of Cotton Fiber Collector',
+            amount: '₹17,700',
+            year: 'AY 2023-24'
+          },
+          {
+            sno: 7,
+            industry: 'Tagros Chemical India',
+            type: 'Industrial Energy Audit',
+            title: 'Energy Audit consultancy.',
+            amount: '₹10,000',
+            year: 'AY 2023-24'
+          }
+        ]
+      },
+      {
+        id: 'society-funds',
+        type: 'society',
+        title: 'III. Professional Societies & Chapter Development Funds',
+        badge: 'Societies & Chapter Funds',
+        headers: ['Sl. No.', 'Funding Scheme / Award Name', 'Funding Body / Society', 'Project Title', 'Amount Sanctioned', 'Academic Year'],
+        data: [
+          {
+            sno: 1,
+            scheme: 'IEEE PES USA MDI Fund',
+            agency: 'IEEE PES USA Headquarters',
+            title: 'Organizing a two-day workshop: "IEEE STEM Innovation Program: Renewable Energy and Smart Systems for Next-Gen Engineers".',
+            amount: '$1,240 USD',
+            year: 'AY 2025-26'
+          },
+          {
+            sno: 2,
+            scheme: 'IEEE PES Chapter Funding (HPSBCP)',
+            agency: 'IEEE PES',
+            title: 'Chapter Program Funding awarded to the student branch for regional performance rankings.',
+            amount: '$325 USD',
+            year: 'AY 2026-27'
+          }
+        ]
+      }
+    ],
     fundedProjects: [
       {
         sno: 1,
-        title: 'Funding to facilitate technological innovation and prototype development for student startup "DroneTribes"',
+        title: 'Funding to facilitate technological innovation and prototype development for student startup "DroneTribes".',
         agency: 'Department of Science and Technology (DST) - Ignition Grant Scheme',
-        amount: '3,00,000',
+        amount: '₹3,00,000',
         period: 'AY 2025-26',
+        year: 'AY 2025-26',
         distinction: 'Sanctioned',
         level: 'National',
         faculty: 'Department of EEE / DroneTribes'
       },
       {
         sno: 2,
-        title: 'Modernization of the Power Electronics and Drives Laboratory with emphasis on e-Mobility powertrain design and testing',
+        title: 'Modernization of the Power Electronics and Drives Laboratory with emphasis on e-Mobility powertrain design and testing.',
         agency: 'All India Council for Technical Education (AICTE) - MODROBS',
-        amount: '12,90,000',
+        amount: '₹12,90,000',
         period: 'AY 2024-25',
+        year: 'AY 2024-25',
         distinction: 'Sanctioned',
         level: 'National',
         faculty: 'Department of EEE'
       },
       {
         sno: 3,
-        title: 'Financial support for organizing 02 National Conferences and 02 Faculty Development Programs (FDPs)',
+        title: 'Financial support for organizing 02 National Conferences and 02 Faculty Development Programs (FDPs).',
         agency: 'All India Council for Technical Education (AICTE) - Institutional Sponsor',
-        amount: '3,50,000',
+        amount: '₹3,50,000',
         period: 'AY 2024-25',
+        year: 'AY 2024-25',
         distinction: 'Sanctioned',
         level: 'National',
         faculty: 'Department of EEE'
       },
       {
         sno: 4,
-        title: 'UG R&D Project: "AI-Based Predictive Maintenance and Cotton Fiber Collection System Using Raspberry Pi for Spinning Mills"',
+        title: 'UG R&D Project: "AI-Based Predictive Maintenance and Cotton Fiber Collection System Using Raspberry Pi for Spinning Mills".',
         agency: 'The Institution of Engineers (India) - IEI R&D Grant-in-Aid Scheme',
-        amount: '40,000',
+        amount: '₹40,000',
         period: 'AY 2026-27',
+        year: 'AY 2026-27',
         distinction: 'Sanctioned',
         level: 'National',
         faculty: 'Department of EEE'
       },
       {
         sno: 5,
-        title: 'Student prototype design: "Defense Jacket - Soldier Health Monitoring and Position Tracking System"',
+        title: 'Student prototype design: "Defense Jacket - Soldier Health Monitoring and Position Tracking System".',
         agency: 'Tamil Nadu State Council for Science and Technology (TNSCST) - Student Project Scheme',
-        amount: '7,500',
+        amount: '₹7,500',
         period: 'AY 2022-23',
+        year: 'AY 2022-23',
         distinction: 'Sanctioned',
         level: 'State',
         faculty: 'Department of EEE'
       },
       {
         sno: 6,
-        title: 'Research project: "Pure Spines"',
+        title: 'Research project: "Pure Spines".',
         agency: 'Tamil Nadu State Council for Science and Technology (TNSCST) - Student Project Scheme',
-        amount: '7,500',
+        amount: '₹7,500',
         period: 'AY 2021-22',
+        year: 'AY 2021-22',
         distinction: 'Sanctioned',
         level: 'State',
         faculty: 'Department of EEE'
       },
       {
         sno: 7,
-        title: 'Organizing a two-day workshop: "IEEE STEM Innovation Program: Renewable Energy and Smart Systems for Next-Gen Engineers"',
+        title: 'Organizing a two-day workshop: "IEEE STEM Innovation Program: Renewable Energy and Smart Systems for Next-Gen Engineers".',
         agency: 'IEEE PES USA Headquarters - MDI Fund',
         amount: '$1,240 USD',
         period: 'AY 2025-26',
+        year: 'AY 2025-26',
         distinction: 'Sanctioned',
         level: 'International',
         faculty: 'Department of EEE / IEEE Student Branch'
       },
       {
         sno: 8,
-        title: 'Chapter Program Funding awarded to the student branch for regional performance rankings',
+        title: 'Chapter Program Funding awarded to the student branch for regional performance rankings.',
         agency: 'IEEE PES - Chapter Funding (HPSBCP)',
         amount: '$325 USD',
         period: 'AY 2026-27',
+        year: 'AY 2026-27',
         distinction: 'Sanctioned',
         level: 'International',
         faculty: 'Department of EEE / IEEE Student Branch'
@@ -380,35 +541,95 @@ export const beEeeData = {
     studentProjects: [
       {
         sno: 1,
-        title: 'Funding to facilitate technological innovation and prototype development for student startup "DroneTribes"',
-        mentor: 'Department of EEE / Student Innovators',
+        title: 'Funding to facilitate technological innovation and prototype development for student startup "DroneTribes".',
+        mentor: 'Student Startup "DroneTribes" / Dept. of EEE',
         agency: 'DST Ignition Grant Scheme',
         grant: '3,00,000',
+        amount: '₹3,00,000',
         year: 'AY 2025-26'
       },
       {
         sno: 2,
-        title: 'UG R&D Project: "AI-Based Predictive Maintenance and Cotton Fiber Collection System Using Raspberry Pi for Spinning Mills"',
-        mentor: 'Department of EEE',
+        title: 'UG R&D Project: "AI-Based Predictive Maintenance and Cotton Fiber Collection System Using Raspberry Pi for Spinning Mills".',
+        mentor: 'UG Student Team / Dept. of EEE',
         agency: 'IEI R&D Grant-in-Aid Scheme',
         grant: '40,000',
+        amount: '₹40,000',
         year: 'AY 2026-27'
       },
       {
         sno: 3,
-        title: 'Student prototype design: "Defense Jacket - Soldier Health Monitoring and Position Tracking System"',
-        mentor: 'Department of EEE',
+        title: 'Student prototype design: "Defense Jacket - Soldier Health Monitoring and Position Tracking System".',
+        mentor: 'Student Team / Dept. of EEE',
         agency: 'TNSCST Student Project Scheme',
         grant: '7,500',
+        amount: '₹7,500',
         year: 'AY 2022-23'
       },
       {
         sno: 4,
-        title: 'Research project: "Pure Spines"',
-        mentor: 'Department of EEE',
+        title: 'Research project: "Pure Spines".',
+        mentor: 'Student Team / Dept. of EEE',
         agency: 'TNSCST Student Project Scheme',
         grant: '7,500',
+        amount: '₹7,500',
         year: 'AY 2021-22'
+      }
+    ],
+    studentProjectInnovations: [
+      {
+        id: 1,
+        title: 'AI-Based Smart Drone',
+        team: 'Guna P, Dharanieesh A, Mathankumar L, and Arumugam M',
+        image: droneProjectImg
+      },
+      {
+        id: 2,
+        title: 'Green Breeze Cooler',
+        team: 'Nagakeerthiga R and Priyanka SS',
+        image: coolerProjectImg
+      },
+      {
+        id: 3,
+        title: 'Smart Shopping Trolley',
+        team: 'Lokesh and Ishwawariya',
+        image: trolleyProjectImg
+      },
+      {
+        id: 4,
+        title: 'Soil Testing Kit',
+        team: 'Deepak J, Ranjithkumar J B and Akash',
+        image: soilProjectImg
+      },
+      {
+        id: 5,
+        title: 'Weather Monitoring Station',
+        team: 'Tharuneswaran S R, Kamalesh S K, Kavin E, Shivasurya K A',
+        image: weatherProjectImg
+      },
+      {
+        id: 6,
+        title: 'Automatic Students Counting and Attendance System',
+        team: 'Mahizha and Deepak J',
+        image: attendanceProjectImg
+      },
+      {
+        id: 7,
+        title: 'Defense Jacket (Soldier Health & Tracking System)',
+        team: 'Vidhyadhran & Team',
+        image: jacketProjectImg
+      },
+      {
+        id: 8,
+        title: 'Affordable Analog Safety Watch with Instant SOS',
+        team: 'Kaarthick Krishna, Sachin J P, DevKrishna, and Swathyshree',
+        image: safetyWatchProjectImg
+      },
+      {
+        id: 9,
+        title: 'Smart Energy Meter',
+        team: 'Ashwin Sivakumar, Pradheeba C, Roopika S, Naveen C, and Padmashree S',
+        image: energyMeterProjectImg
       }
     ],
     consultancyProjects: [
@@ -418,7 +639,8 @@ export const beEeeData = {
         type: 'Industrial Consultancy',
         title: 'BLDC Motor Testing and Performance Analysis.',
         amount: '₹1,61,945',
-        period: 'AY 2023-24'
+        period: 'AY 2023-24',
+        year: 'AY 2023-24'
       },
       {
         sno: 2,
@@ -426,7 +648,8 @@ export const beEeeData = {
         type: 'Industrial Consultancy',
         title: 'CNC machine Mechanical Product Quality Analyzer & Workstation Illumination and Noise Survey.',
         amount: '₹1,53,400',
-        period: 'AY 2023-24'
+        period: 'AY 2023-24',
+        year: 'AY 2023-24'
       },
       {
         sno: 3,
@@ -434,7 +657,8 @@ export const beEeeData = {
         type: 'Sponsored Research',
         title: 'Designing a Drone Thrust Analyzer.',
         amount: '₹54,498',
-        period: 'AY 2023-24'
+        period: 'AY 2023-24',
+        year: 'AY 2023-24'
       },
       {
         sno: 4,
@@ -442,7 +666,8 @@ export const beEeeData = {
         type: 'Industrial Energy Audit',
         title: 'Energy Audit in Handloom Machines.',
         amount: '₹50,000',
-        period: 'AY 2023-24'
+        period: 'AY 2023-24',
+        year: 'AY 2023-24'
       },
       {
         sno: 5,
@@ -450,7 +675,8 @@ export const beEeeData = {
         type: 'Sponsored Research',
         title: 'Performance Analysis and Design enhancement of BLDC motor.',
         amount: '₹50,000',
-        period: 'AY 2021-22'
+        period: 'AY 2021-22',
+        year: 'AY 2021-22'
       },
       {
         sno: 6,
@@ -458,7 +684,8 @@ export const beEeeData = {
         type: 'Prototype Development',
         title: 'Design of Cotton Fiber Collector',
         amount: '₹17,700',
-        period: 'AY 2023-24'
+        period: 'AY 2023-24',
+        year: 'AY 2023-24'
       },
       {
         sno: 7,
@@ -466,7 +693,8 @@ export const beEeeData = {
         type: 'Industrial Energy Audit',
         title: 'Energy Audit consultancy.',
         amount: '₹10,000',
-        period: 'AY 2023-24'
+        period: 'AY 2023-24',
+        year: 'AY 2023-24'
       }
     ]
 };

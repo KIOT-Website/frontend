@@ -19,6 +19,7 @@ import {
     Award
 } from 'lucide-react'
 import { useNavigate } from 'react-router-dom'
+import SEO from '../components/Common/SEO'
 
 const COEPage = () => {
     const navigate = useNavigate()
@@ -38,6 +39,14 @@ const COEPage = () => {
 
     return (
         <div className="min-h-screen bg-[#FDFDFD] font-graphik pb-24">
+            <SEO 
+                title="Controller of Examinations (COE) | Exam Schedules & Results"
+                description="Access Autonomous examination schedules, end semester results, grade sheet corrections, transcripts, and COE circulars at Knowledge Institute of Technology (KIOT) Salem."
+                keywords="KIOT COE, Exam Schedules KIOT, Semester Results, Controller of Examinations Salem, Transcripts KIOT"
+                breadcrumbs={[
+                    { name: 'Exams', url: '/exams/coe' }
+                ]}
+            />
             
             {/* ─── HERO SECTION ─── */}
             <div className="bg-[#224292] pt-16 pb-32 relative overflow-hidden">
