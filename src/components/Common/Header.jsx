@@ -61,7 +61,8 @@ const navLinks = [
       { name: 'Governing Council', href: 'about/governing-council', icon: ShieldCheck },
       { name: 'Institutional Policies', href: 'about/institutional-policies', icon: FileText },
       { name: 'Accreditation & Ranking', href: 'about/accreditation-ranking', icon: FileText },
-      { name: 'College Rules', href: 'about/college-rules', icon: BookOpen }
+      { name: 'College Rules', href: 'about/college-rules', icon: BookOpen },
+      { name: 'KIOT Faculty List', href: 'about-us/kiot-faculty-list/', icon: GraduationCap }
     ]
   },
   {
@@ -155,6 +156,8 @@ const searchableItems = [
   { title: 'Governing Council Members', type: 'About', path: '/about/governing-council' },
   { title: 'Institutional Policies & Guidelines', type: 'About', path: '/about/institutional-policies' },
   { title: 'Accreditation, Rankings & NAAC', type: 'About', path: '/about/accreditation-ranking' },
+  { title: 'College Rules & Regulations', type: 'About', path: '/about/college-rules' },
+  { title: 'KIOT Faculty List', type: 'About', path: '/about-us/kiot-faculty-list/' },
   
   // Academics section
   { title: 'Undergraduate Programmes (B.E / B.Tech)', type: 'Academics', path: '/academics/undergraduate' },

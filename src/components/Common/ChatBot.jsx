@@ -5,10 +5,7 @@ import {
   ArrowLeft, Search, Phone, Mail, MapPin, GraduationCap,
   Building2, Trophy, Bus, BookOpen, Coffee
 } from 'lucide-react';
-import chatbotMan from '../../assets/main/chatbot_man.webp';
-import chatbotRobot from '../../assets/main/chatbot_robot.webp';
-import chatbotFull from '../../assets/main/chatbot_full.webp';
-import studentAvatar from '../../assets/main/chatbot_avatar.webp';
+import chatbotKiot from '../../assets/main/chatbot_kiot.png';
 
 const FAQ_DATA = {
   categories: [
@@ -157,20 +154,20 @@ const ChatBot = () => {
   };
 
   return (
-    <div className="fixed bottom-20 right-4 sm:bottom-24 sm:right-6 z-[9998] font-graphik">
+    <div className="fixed bottom-[78px] right-4 sm:right-6 z-[9998] font-graphik w-11 flex flex-col items-center">
       <AnimatePresence>
         {isOpen && (
           <motion.div
             initial={{ opacity: 0, scale: 0.8, y: 50, transformOrigin: 'bottom right' }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.8, y: 50 }}
-            className="absolute bottom-14 sm:bottom-18 right-0 w-[290px] sm:w-[380px] h-[400px] sm:h-[480px] bg-white rounded-3xl shadow-[0_20px_50px_rgba(34,66,146,0.2)] border border-slate-100 overflow-hidden flex flex-col"
+            className="absolute bottom-16 right-0 w-[290px] sm:w-[380px] h-[400px] sm:h-[480px] bg-white rounded-3xl shadow-[0_20px_50px_rgba(34,66,146,0.2)] border border-slate-100 overflow-hidden flex flex-col"
           >
             {/* Header */}
             <div className="bg-[#224292] p-3 sm:p-4 flex items-center justify-between text-white shrink-0">
               <div className="flex items-center gap-2 sm:gap-3">
-                <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-white overflow-hidden border border-white/20">
-                  <img src={studentAvatar} alt="Avatar" className="w-full h-full object-cover" />
+                <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-white/10 overflow-hidden flex items-center justify-center p-0.5 border border-white/20 shrink-0">
+                  <img src={chatbotKiot} alt="KIOT Assistant" className="w-full h-full object-contain" />
                 </div>
                 <div>
                   <h3 className="font-black text-xs sm:text-sm tracking-tight">KIOT Assistant</h3>
@@ -290,25 +287,24 @@ const ChatBot = () => {
         )}
       </AnimatePresence>
 
-      {/* FAB */}
+      {/* FAB Button (Slightly increased size, aligned above ScrollToTop) */}
       <motion.button
-        whileHover={{ scale: 1.05 }}
-        whileTap={{ scale: 0.95 }}
+        whileHover={{ scale: 1.08 }}
+        whileTap={{ scale: 0.94 }}
         onClick={() => setIsOpen(!isOpen)}
-        className={`relative w-12 h-12 sm:w-16 sm:h-16 rounded-full flex items-center justify-center shadow-[0_15px_40px_rgba(34,66,146,0.3)] transition-all duration-500 overflow-hidden ${
-          isOpen ? 'bg-white border-2 border-[#224292]' : 'bg-[#224292]'
-        }`}
+        className="relative h-[52px] w-[52px] shrink-0 flex items-center justify-center transition-all duration-300 focus:outline-none drop-shadow-[0_8px_18px_rgba(0,0,0,0.18)] hover:drop-shadow-[0_12px_24px_rgba(0,0,0,0.25)]"
+        title={isOpen ? "Close Chat" : "Chat with KIOT Assistant"}
       >
         {isOpen ? (
-          <X className="w-5 h-5 sm:w-7 sm:h-7 text-[#224292]" />
+          <div className="h-[52px] w-[52px] rounded-full bg-[#224292] text-white flex items-center justify-center shadow-md transition-transform duration-300 hover:rotate-90">
+            <X className="w-6 h-6 text-white" />
+          </div>
         ) : (
-          <>
-            <img src={studentAvatar} alt="Chat" className="w-full h-full object-cover scale-110" />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#224292]/40 to-transparent pointer-events-none" />
-          </>
-        )}
-        {!isOpen && (
-          <span className="absolute top-0.5 right-0.5 w-3 h-3 sm:top-1 sm:right-1 sm:w-4 sm:h-4 bg-[#ffc107] rounded-full border-2 border-white animate-bounce shadow-md" />
+          <img 
+            src={chatbotKiot} 
+            alt="KIOT Chatbot" 
+            className="w-full h-full object-contain filter hover:brightness-105 transition-all duration-300" 
+          />
         )}
       </motion.button>
     </div>

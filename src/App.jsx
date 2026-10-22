@@ -23,6 +23,7 @@ import AccreditationPage from './pages/AccreditationPage'
 import GoverningCouncilPage from './pages/GoverningCouncilPage'
 import GuidelinesPage from './pages/GuidelinesPage'
 const CollegeRulesPage = safeLazy(() => import('./pages/CollegeRulesPage'))
+const KiotFacultyListPage = safeLazy(() => import('./pages/KiotFacultyListPage'))
 import IQACPage from './pages/IQACPage'
 import UnderConstruction from './components/UnderConstruction/UnderConstruction'
 import PlacementOverviewPage from './pages/PlacementOverviewPage'
@@ -305,6 +306,22 @@ function App() {
       "/about/about-us": {
         title: "About KIOT | Knowledge Institute of Technology",
         desc: "Learn about KIOT, a leading autonomous engineering college in Salem, Tamil Nadu, committed to technical excellence and placements."
+      },
+      "/about-us/kiot-faculty-list": {
+        title: "KIOT Faculty List | Knowledge Institute of Technology",
+        desc: "Meet the experienced faculty, professors, and researchers of Knowledge Institute of Technology (KIOT) Salem across all departments."
+      },
+      "/about-us/kiot-faculty-list/": {
+        title: "KIOT Faculty List | Knowledge Institute of Technology",
+        desc: "Meet the experienced faculty, professors, and researchers of Knowledge Institute of Technology (KIOT) Salem across all departments."
+      },
+      "/about/kiot-faculty-list": {
+        title: "KIOT Faculty List | Knowledge Institute of Technology",
+        desc: "Meet the experienced faculty, professors, and researchers of Knowledge Institute of Technology (KIOT) Salem across all departments."
+      },
+      "/about/kiot-faculty-list/": {
+        title: "KIOT Faculty List | Knowledge Institute of Technology",
+        desc: "Meet the experienced faculty, professors, and researchers of Knowledge Institute of Technology (KIOT) Salem across all departments."
       },
       "/about-us": {
         title: "About KIOT | Knowledge Institute of Technology",
@@ -1156,6 +1173,8 @@ function App() {
                   <Route path="/about/accreditation-ranking" element={<AccreditationPage />} />
                   <Route path="/about/governing-council" element={<GoverningCouncilPage />} />
                   <Route path="/about/college-rules" element={<CollegeRulesPage />} />
+                  <Route path="/about/kiot-faculty-list" element={<KiotFacultyListPage />} />
+                  <Route path="/about/kiot-faculty-list/" element={<KiotFacultyListPage />} />
                   <Route path="/about-us" element={<AboutUsPage />} />
                   <Route path="/our-values" element={<OurValuesPage />} />
                   <Route path="/promoters" element={<LeadershipPage />} />
@@ -1164,6 +1183,8 @@ function App() {
                   <Route path="/accreditation-ranking" element={<AccreditationPage />} />
                   <Route path="/governing-council" element={<GoverningCouncilPage />} />
                   <Route path="/college-rules" element={<CollegeRulesPage />} />
+                  <Route path="/about-us/kiot-faculty-list" element={<KiotFacultyListPage />} />
+                  <Route path="/about-us/kiot-faculty-list/" element={<KiotFacultyListPage />} />
                   
                   {/* Placement Pages */}
                   <Route path="/placements" element={<UnderConstruction />} />

@@ -74,6 +74,7 @@ const Footer = () => {
         { name: 'Governing Council', href: '/about/governing-council' },
         { name: 'Institutional Policies', href: '/about/institutional-policies' },
         { name: 'College Rules', href: '/about/college-rules' },
+        { name: 'KIOT Faculty List', href: '/about-us/kiot-faculty-list/' },
         { name: 'Programs Offered', href: '/academics/undergraduate' },
       ]
     },

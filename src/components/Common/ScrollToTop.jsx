@@ -44,7 +44,8 @@ const ScrollToTop = () => {
         >
           <button
             onClick={scrollToTop}
-            className="group relative flex h-11 w-11 items-center justify-center rounded-full bg-white shadow-[0_15px_40px_rgba(34,66,146,0.15)] transition-all hover:bg-[#224292] hover:shadow-[0_20px_50px_rgba(34,66,146,0.25)]"
+            aria-label="Scroll to top"
+            className="group relative flex h-11 w-11 items-center justify-center rounded-full bg-[#224292] text-white shadow-[0_10px_30px_rgba(34,66,146,0.35)] transition-all duration-300 hover:bg-[#1a3478] hover:scale-105 active:scale-95"
           >
             {/* SVG Progress Circle */}
             <svg className="absolute h-full w-full -rotate-90 p-1">
@@ -54,7 +55,7 @@ const ScrollToTop = () => {
                 r="46%"
                 fill="none"
                 strokeWidth="2"
-                className="stroke-[#224292]/5"
+                className="stroke-white/25"
               />
               <motion.circle
                 cx="50%"
@@ -72,7 +73,7 @@ const ScrollToTop = () => {
 
             {/* Icon */}
             <ChevronUp 
-              className="relative z-10 h-5 w-5 text-[#224292] transition-all group-hover:scale-125 group-hover:text-white" 
+              className="relative z-10 h-5 w-5 text-white transition-transform duration-200 group-hover:-translate-y-0.5" 
             />
           </button>
         </motion.div>
