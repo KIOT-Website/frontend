@@ -17,6 +17,12 @@ export default defineConfig({
   server: {
     host: true, // Listen on all network interfaces
     port: 5173,
+    allowedHosts: ['beta.kiot.ac.in', 'kiot.ac.in', '.kiot.ac.in', 'localhost', '127.0.0.1'],
+  },
+  preview: {
+    host: true,
+    port: 4173,
+    allowedHosts: ['beta.kiot.ac.in', 'kiot.ac.in', '.kiot.ac.in', 'localhost', '127.0.0.1'],
   },
   build: {
     chunkSizeWarningLimit: 3000,
