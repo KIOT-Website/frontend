@@ -226,55 +226,55 @@ const studentNptelMap = {
 };
 
 // Syllabus PDF Imports
-import mechUgPdf from '../../assets/Curriculum Syllabus/1. MECH/UG - MECH R23 - I - VI SEM - Syllabus.pdf'
+import mechUgPdf from '../../assets/Curriculum Syllabus/1. MECH/MECH - 1 - 8 SEM SYLLABUS.pdf'
 import mechPgPdf from '../../assets/Curriculum Syllabus/1. MECH/PG - M.E.-ISE I-IV SEM (New).pdf'
-import eceUgPdf from '../../assets/Curriculum Syllabus/2. ECE/UG - ECE - I - VI SEM- Syllabus.pdf'
+import eceUgPdf from '../../assets/Curriculum Syllabus/2. ECE/ECE - 1 - 8 SEM SYLLABUS.pdf'
 import ecePgPdf from '../../assets/Curriculum Syllabus/2. ECE/PG - AE SYLLABUS (I - IV SEM).pdf'
-import eeeUgPdf from '../../assets/Curriculum Syllabus/3. EEE/UG - EEE - I - VI SEM Syllabus.pdf'
+import eeeUgPdf from '../../assets/Curriculum Syllabus/3. EEE/EEE - 1 - 8 Sem Syllabus.pdf'
 import eeePgPdf from '../../assets/Curriculum Syllabus/3. EEE/PG - PED - I - IV SEM SYLLABUS.pdf'
-import cseUgPdf from '../../assets/Curriculum Syllabus/4. CSE/UG - CSE - I - VI SEM Syllabus.pdf'
+import cseUgPdf from '../../assets/Curriculum Syllabus/4. CSE/CSE - 1 - 8 Sem Syllabus.pdf'
 import sePgPdf from '../../assets/Curriculum Syllabus/4. CSE/PG- SE - I - IV SEM SYLLABUS.pdf'
-import civilUgPdf from '../../assets/Curriculum Syllabus/5. CIVIL/CIVIL - I - VI SEM SYLLABUS.pdf'
+import civilUgPdf from '../../assets/Curriculum Syllabus/5. CIVIL/CIVIL - 1 - 8 SEM SYLLABUS.pdf'
 import itSem1_2Pdf from '../../assets/academics/it_syllabus/syllabus 1&2.PDF'
 import itSem3Pdf from '../../assets/academics/it_syllabus/syllabus 3.pdf'
 import itSem4Pdf from '../../assets/academics/it_syllabus/syllabus 4.pdf'
 import itSem5Pdf from '../../assets/academics/it_syllabus/syllabus 5.pdf'
 import itSem6Pdf from '../../assets/academics/it_syllabus/syllabus 6.pdf'
 import itSem7_8Pdf from '../../assets/academics/it_syllabus/syllabus 7 & 8.pdf'
-import csbsUgPdf from '../../assets/Curriculum Syllabus/7. CSBS/CSBS - I - VI SEM SYLLABUS.pdf'
-import aidsUgPdf from '../../assets/Curriculum Syllabus/8. AI&DS/AI&DS I - VI SEM SYLLABUS.pdf'
+import csbsUgPdf from '../../assets/Curriculum Syllabus/7. CSBS/CSBS - 1 - 8 SEM SYLLABUS.pdf'
+import aidsUgPdf from '../../assets/Curriculum Syllabus/8. AI&DS/AI&DS - 1 - 8 SEM SYLLABUS.pdf'
 import mbaIevPdf from '../../assets/Curriculum Syllabus/9. MBA (IEV)/MBA (IEV) - I - IV SEM SYLLABUS.pdf'
-import ecxPdf from '../../assets/Curriculum Syllabus/10. ECX/B.E ELECTRONICS AND COMPUTER ENGINEERING SYALLABUS(I-IV).pdf'
+import ecxPdf from '../../assets/Curriculum Syllabus/10. ECX/ECX - 1 - 4 SEM SYLLABUS.pdf'
 import mbaGenPdf from '../../assets/Curriculum Syllabus/11. MBA(General)/MBA (General ) - I - IV SEM SYLLABUS.pdf'
-import mcaPdf from '../../assets/Curriculum Syllabus/12. M.C.A/MCA - I - II SEM SYLLABUS.pdf'
+import mcaPdf from '../../assets/Curriculum Syllabus/12. M.C.A/M.C.A - 1- 4 SEM SYLLABUS.pdf'
 
 const SYLLABUS_PDF_MAP = {
   'be-mechanical': [
-    { title: 'B.E. Mechanical Engineering (I - VI SEM) Syllabus', file: mechUgPdf, year: 'Regulation 2023', sem: 'I - VI' }
+    { title: 'B.E. Mechanical Engineering (I - VIII SEM) Syllabus', file: mechUgPdf, year: 'Regulation 2023', sem: 'I - VIII' }
   ],
   'me-ise': [
     { title: 'M.E. Industrial Safety Engineering (I - IV SEM) Syllabus', file: mechPgPdf, year: 'Regulation 2023', sem: 'I - IV' }
   ],
   'be-ece': [
-    { title: 'B.E. Electronics and Communication Engineering (I - VI SEM) Syllabus', file: eceUgPdf, year: 'Regulation 2023', sem: 'I - VI' }
+    { title: 'B.E. Electronics and Communication Engineering (I - VIII SEM) Syllabus', file: eceUgPdf, year: 'Regulation 2023', sem: 'I - VIII' }
   ],
   'me-ae': [
     { title: 'M.E. Automotive Electronics (I - IV SEM) Syllabus', file: ecePgPdf, year: 'Regulation 2023', sem: 'I - IV' }
   ],
   'be-eee': [
-    { title: 'B.E. Electrical and Electronics Engineering (I - VI SEM) Syllabus', file: eeeUgPdf, year: 'Regulation 2023', sem: 'I - VI' }
+    { title: 'B.E. Electrical and Electronics Engineering (I - VIII SEM) Syllabus', file: eeeUgPdf, year: 'Regulation 2023', sem: 'I - VIII' }
   ],
   'me-ped': [
     { title: 'M.E. Power Electronics and Drives (I - IV SEM) Syllabus', file: eeePgPdf, year: 'Regulation 2023', sem: 'I - IV' }
   ],
   'be-cse': [
-    { title: 'B.E. Computer Science and Engineering (I - VI SEM) Syllabus', file: cseUgPdf, year: 'Regulation 2023', sem: 'I - VI' }
+    { title: 'B.E. Computer Science and Engineering (I - VIII SEM) Syllabus', file: cseUgPdf, year: 'Regulation 2023', sem: 'I - VIII' }
   ],
   'me-se': [
     { title: 'M.E. Software Engineering (I - IV SEM) Syllabus', file: sePgPdf, year: 'Regulation 2023', sem: 'I - IV' }
   ],
   'be-civil': [
-    { title: 'B.E. Civil Engineering (I - VI SEM) Syllabus', file: civilUgPdf, year: 'Regulation 2023', sem: 'I - VI' }
+    { title: 'B.E. Civil Engineering (I - VIII SEM) Syllabus', file: civilUgPdf, year: 'Regulation 2023', sem: 'I - VIII' }
   ],
   'btech-it': [
     { title: 'B.Tech Information Technology (I & II SEM) Syllabus', file: itSem1_2Pdf, year: 'Regulation 2023', sem: 'I - II' },
@@ -285,10 +285,10 @@ const SYLLABUS_PDF_MAP = {
     { title: 'B.Tech Information Technology (VII & VIII SEM) Syllabus', file: itSem7_8Pdf, year: 'Regulation 2023', sem: 'VII - VIII' }
   ],
   'btech-csbs': [
-    { title: 'B.Tech Computer Science and Business Systems (I - VI SEM) Syllabus', file: csbsUgPdf, year: 'Regulation 2023', sem: 'I - VI' }
+    { title: 'B.Tech Computer Science and Business Systems (I - VIII SEM) Syllabus', file: csbsUgPdf, year: 'Regulation 2023', sem: 'I - VIII' }
   ],
   'btech-aids': [
-    { title: 'B.Tech Artificial Intelligence and Data Science (I - VI SEM) Syllabus', file: aidsUgPdf, year: 'Regulation 2023', sem: 'I - VI' }
+    { title: 'B.Tech Artificial Intelligence and Data Science (I - VIII SEM) Syllabus', file: aidsUgPdf, year: 'Regulation 2023', sem: 'I - VIII' }
   ],
   'mba-iev': [
     { title: 'MBA Innovation, Entrepreneurship and Venture Development (IEV) (I - IV SEM) Syllabus', file: mbaIevPdf, year: 'Regulation 2023', sem: 'I - IV' }
@@ -303,7 +303,7 @@ const SYLLABUS_PDF_MAP = {
     { title: 'MBA General (I - IV SEM) Syllabus', file: mbaGenPdf, year: 'Regulation 2023', sem: 'I - IV' }
   ],
   'mca': [
-    { title: 'MCA (I - II SEM) Syllabus', file: mcaPdf, year: 'Regulation 2023', sem: 'I - II' }
+    { title: 'MCA (I - IV SEM) Syllabus', file: mcaPdf, year: 'Regulation 2023', sem: 'I - IV' }
   ]
 }
 

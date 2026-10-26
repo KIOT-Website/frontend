@@ -21,16 +21,17 @@ const civilBos = '/assets/academics/BOS committe mambers/5.-Civil-BOS-Committee-
 const shBos = '/assets/academics/BOS committe mambers/6.-SH-BOS-Members-list.pdf'
 const mbaBos = '/assets/academics/BOS committe mambers/7.-MBA-BOS-Members-list.pdf'
 
-// Academic Council Minutes
-const acm01 = '/assets/academics/Academic Council/ACM-01-MOM.pdf'
-const acm02 = '/assets/academics/Academic Council/ACM-02-MOM.pdf'
-const acm03 = '/assets/academics/Academic Council/ACM-03-MOM.pdf'
-const acm04 = '/assets/academics/Academic Council/ACM-04-MOM.pdf'
-const acm05 = '/assets/academics/Academic Council/ACM-05-MOM.pdf'
-const acm06 = '/assets/academics/Academic Council/ACM-6-MOM.pdf'
-const acm07 = '/assets/academics/Academic Council/ACM-7-MOM.pdf'
-const acm08 = '/assets/academics/Academic Council/ACM-8-MOM.pdf'
-const acm09 = '/assets/academics/Academic Council/ACM-09-MOM.pdf'
+// Academic Council Minutes & Composition (from src/assets/academics/ACM - MOM)
+import acm01 from '../assets/academics/ACM - MOM/ACM - 01 - MOM.pdf'
+import acm02 from '../assets/academics/ACM - MOM/ACM - 02 - MOM.pdf'
+import acm03 from '../assets/academics/ACM - MOM/ACM - 03 - MOM.pdf'
+import acm04 from '../assets/academics/ACM - MOM/ACM - 04 - MOM.pdf'
+import acm05 from '../assets/academics/ACM - MOM/ACM - 05 - MOM.pdf'
+import acm06 from '../assets/academics/ACM - MOM/ACM - 06 - MOM.pdf'
+import acm07 from '../assets/academics/ACM - MOM/ACM - 07 - MOM.pdf'
+import acm08 from '../assets/academics/ACM - MOM/ACM - 08 - MOM.pdf'
+import acm09 from '../assets/academics/ACM - MOM/ACM - 09 - MOM.pdf'
+import acmComposition from '../assets/academics/ACM - MOM/Composition of Academic Council (AY- 2023-2026).pdf'
 import campusImg from '../assets/main/indian_campus_hero.webp'
 import sixLegImg from '../assets/academics/6 LEG Model.jpg'
 import autonoms5 from '../assets/Admissions/autonoms5.png'
@@ -58,20 +59,20 @@ const mbaIevReg = '/assets/Academic Regulations/MBA(IEV) R2024 _V4 wef 16.05.202
 
 // Import Curriculum & Syllabus PDFs
 import mechPgSyllabus from '../assets/Curriculum Syllabus/1. MECH/PG - M.E.-ISE I-IV SEM (New).pdf'
-import mechUgSyllabus from '../assets/Curriculum Syllabus/1. MECH/UG - MECH R23 - I - VI SEM - Syllabus.pdf'
-import ecxSyllabus from '../assets/Curriculum Syllabus/10. ECX/B.E ELECTRONICS AND COMPUTER ENGINEERING SYALLABUS(I-IV).pdf'
+import mechUgSyllabus from '../assets/Curriculum Syllabus/1. MECH/MECH - 1 - 8 SEM SYLLABUS.pdf'
+import ecxSyllabus from '../assets/Curriculum Syllabus/10. ECX/ECX - 1 - 4 SEM SYLLABUS.pdf'
 import mbaGenSyllabus from '../assets/Curriculum Syllabus/11. MBA(General)/MBA (General ) - I - IV SEM SYLLABUS.pdf'
-import mcaSyllabus from '../assets/Curriculum Syllabus/12. M.C.A/MCA - I - II SEM SYLLABUS.pdf'
+import mcaSyllabus from '../assets/Curriculum Syllabus/12. M.C.A/M.C.A - 1- 4 SEM SYLLABUS.pdf'
 import ecePgSyllabus from '../assets/Curriculum Syllabus/2. ECE/PG - AE SYLLABUS (I - IV SEM).pdf'
-import eceUgSyllabus from '../assets/Curriculum Syllabus/2. ECE/UG - ECE - I - VI SEM- Syllabus.pdf'
+import eceUgSyllabus from '../assets/Curriculum Syllabus/2. ECE/ECE - 1 - 8 SEM SYLLABUS.pdf'
 import eeePgSyllabus from '../assets/Curriculum Syllabus/3. EEE/PG - PED - I - IV SEM SYLLABUS.pdf'
-import eeeUgSyllabus from '../assets/Curriculum Syllabus/3. EEE/UG - EEE - I - VI SEM Syllabus.pdf'
+import eeeUgSyllabus from '../assets/Curriculum Syllabus/3. EEE/EEE - 1 - 8 Sem Syllabus.pdf'
 import csePgSyllabus from '../assets/Curriculum Syllabus/4. CSE/PG- SE - I - IV SEM SYLLABUS.pdf'
-import cseUgSyllabus from '../assets/Curriculum Syllabus/4. CSE/UG - CSE - I - VI SEM Syllabus.pdf'
-import civilSyllabus from '../assets/Curriculum Syllabus/5. CIVIL/CIVIL - I - VI SEM SYLLABUS.pdf'
-import itSyllabus from '../assets/Curriculum Syllabus/6. IT/IT - I - VI SEM SYLLABUS.pdf'
-import csbsSyllabus from '../assets/Curriculum Syllabus/7. CSBS/CSBS - I - VI SEM SYLLABUS.pdf'
-import aidsSyllabus from '../assets/Curriculum Syllabus/8. AI&DS/AI&DS I - VI SEM SYLLABUS.pdf'
+import cseUgSyllabus from '../assets/Curriculum Syllabus/4. CSE/CSE - 1 - 8 Sem Syllabus.pdf'
+import civilSyllabus from '../assets/Curriculum Syllabus/5. CIVIL/CIVIL - 1 - 8 SEM SYLLABUS.pdf'
+import itSyllabus from '../assets/Curriculum Syllabus/6. IT/IT - I - 8 SEM SYLLABUS.pdf'
+import csbsSyllabus from '../assets/Curriculum Syllabus/7. CSBS/CSBS - 1 - 8 SEM SYLLABUS.pdf'
+import aidsSyllabus from '../assets/Curriculum Syllabus/8. AI&DS/AI&DS - 1 - 8 SEM SYLLABUS.pdf'
 import mbaIevSyllabus from '../assets/Curriculum Syllabus/9. MBA (IEV)/MBA (IEV) - I - IV SEM SYLLABUS.pdf'
 
 const AutonomousPage = () => {
@@ -117,6 +118,7 @@ const AutonomousPage = () => {
     const tabs = [
         { name: 'Overview', id: 'overview', icon: Layout },
         { name: 'Approvals', id: 'approvals', icon: ShieldCheck },
+        { name: 'Academic Council (ACM)', id: 'acm', icon: FileText },
         { name: 'Statutory Committees', id: 'committees', icon: Users },
         { name: 'CDDA', id: 'cdda', icon: Building2 },
         { name: 'Regulations', id: 'regulations', icon: FileText },
@@ -505,6 +507,132 @@ const AutonomousPage = () => {
                         </motion.section>
                     )}
 
+                    {activeTab === 'acm' && (
+                        <motion.section 
+                            key="acm"
+                            initial={{ opacity: 0 }}
+                            animate={{ opacity: 1 }}
+                            exit={{ opacity: 0 }}
+                            transition={{ duration: 0.3 }}
+                            id="acm" 
+                            className="scroll-mt-32"
+                        >
+                            <div className="mb-8">
+                                <div className="flex items-center gap-3 mb-2">
+                                    <div className="w-10 h-10 bg-blue-50 rounded-xl flex items-center justify-center text-[#18357a]">
+                                        <FileText size={22} />
+                                    </div>
+                                    <h2 className="text-2xl sm:text-3xl font-bold text-[#18357a]">Academic Council (ACM)</h2>
+                                </div>
+                                <p className="text-sm font-normal text-slate-600 max-w-3xl leading-relaxed">
+                                    The Academic Council is the principal academic authority of an autonomous institution, responsible for maintaining academic quality, planning curriculum, and ensuring effective teaching-learning processes.
+                                </p>
+                            </div>
+
+                            <div className="space-y-6">
+                                {/* Composition of Academic Council */}
+                                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-5 rounded-xl bg-white border border-slate-200/80 shadow-sm">
+                                    <div className="flex items-center gap-3.5">
+                                        <div className="w-11 h-11 rounded-lg bg-[#18357a]/10 flex items-center justify-center text-[#18357a] shrink-0">
+                                            <FileText size={22} />
+                                        </div>
+                                        <div>
+                                            <h4 className="text-sm sm:text-base font-bold text-[#18357a]">Composition of Academic Council</h4>
+                                            <p className="text-xs text-slate-500">Academic Year 2023–2026</p>
+                                        </div>
+                                    </div>
+                                    <a 
+                                        href={acmComposition} 
+                                        target="_blank" 
+                                        rel="noopener noreferrer" 
+                                        style={{ color: '#ffffff' }}
+                                        className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-[#18357a] hover:bg-[#12285a] !text-white text-xs font-semibold shadow-sm transition-all hover:scale-[1.02] shrink-0 cursor-pointer"
+                                    >
+                                        <Download size={14} className="!text-white shrink-0" style={{ color: '#ffffff' }} />
+                                        <span className="!text-white font-semibold" style={{ color: '#ffffff' }}>View Composition PDF</span>
+                                    </a>
+                                </div>
+
+                                {/* Primary Functions */}
+                                <div className="bg-white border border-slate-200/80 rounded-xl p-6 shadow-sm">
+                                    <h4 className="text-xs font-bold uppercase tracking-wider text-[#18357a] mb-4">
+                                        Primary Functions & Responsibilities
+                                    </h4>
+                                    <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-3">
+                                        {[
+                                            'Highest academic authority of the institution.',
+                                            'Approves curriculum, syllabus, and academic regulations.',
+                                            'Revises courses based on industry needs and AICTE / UGC norms.',
+                                            'Recommends new UG, PG, and certificate programmes.',
+                                            'Approves credit system, attendance, grading, and degree requirements.',
+                                            'Monitors teaching-learning process and academic quality.',
+                                            'Reviews student performance and programme outcomes.',
+                                            'Approves examination system and assessment methods.',
+                                            'Supports internships, industrial visits, projects, and skill development.',
+                                            'Considers feedback from students, faculty, alumni, and industry.',
+                                            'Recommends major academic matters to the Governing Body.',
+                                            'Ensures continuous improvement and academic excellence.',
+                                            'Promotes research, innovation, patents, and publications.',
+                                            'Approves academic calendar and exam schedules.',
+                                            'Ensures NBA and NAAC quality standards.'
+                                        ].map((f, j) => (
+                                            <div key={j} className="flex items-start gap-2.5 py-1">
+                                                <div className="w-4 h-4 bg-emerald-50 rounded-full flex items-center justify-center text-emerald-600 shrink-0 mt-0.5">
+                                                    <CheckCircle2 size={11} />
+                                                </div>
+                                                <p className="text-xs sm:text-sm font-normal text-slate-700 leading-relaxed">{f}</p>
+                                            </div>
+                                        ))}
+                                    </div>
+                                </div>
+
+                                {/* Minutes of Meeting Table */}
+                                <div className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
+                                    <div className="bg-slate-50/80 px-6 py-3.5 border-b border-slate-200 flex items-center justify-between">
+                                        <h5 className="text-xs font-bold uppercase tracking-wider text-[#18357a]">
+                                            Academic Council Minutes of Meeting (MOM)
+                                        </h5>
+                                        <span className="text-xs text-slate-500 font-medium">9 Meetings Recorded</span>
+                                    </div>
+                                    <div className="overflow-x-auto">
+                                        <table className="w-full text-left border-collapse font-graphik text-sm">
+                                            <thead>
+                                                <tr className="bg-[#18357a] text-white">
+                                                    <th className="py-3 px-6 font-semibold text-xs uppercase tracking-wider text-center w-1/3">Meeting No.</th>
+                                                    <th className="py-3 px-6 font-semibold text-xs uppercase tracking-wider text-center w-1/3">Date</th>
+                                                    <th className="py-3 px-6 font-semibold text-xs uppercase tracking-wider text-center w-1/3">Minutes of Meeting</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                {[
+                                                    { no: 'ACM-01', date: '08.07.2023', link: acm01 },
+                                                    { no: 'ACM-02', date: '09.09.2023', link: acm02 },
+                                                    { no: 'ACM-03', date: '23.01.2024', link: acm03 },
+                                                    { no: 'ACM-04', date: '06.07.2024', link: acm04 },
+                                                    { no: 'ACM-05', date: '11.01.2025', link: acm05 },
+                                                    { no: 'ACM-06', date: '23.06.2025', link: acm06 },
+                                                    { no: 'ACM-07', date: '11.10.2025', link: acm07 },
+                                                    { no: 'ACM-08', date: '15.12.2025', link: acm08 },
+                                                    { no: 'ACM-09', date: '16.05.2026', link: acm09 },
+                                                ].map((row, index) => (
+                                                    <tr key={index} className="odd:bg-white even:bg-[#f4f6fa] border-b border-slate-200/70 hover:bg-slate-100/80 transition-colors">
+                                                        <td className="py-3 px-6 text-slate-700 text-center font-medium">{row.no}</td>
+                                                        <td className="py-3 px-6 text-slate-700 text-center font-normal">{row.date}</td>
+                                                        <td className="py-3 px-6 text-center">
+                                                            <a href={row.link} target="_blank" rel="noopener noreferrer" className="text-[#18357a] font-semibold hover:text-[#ffc107] hover:underline text-xs">
+                                                                Click here
+                                                            </a>
+                                                        </td>
+                                                    </tr>
+                                                ))}
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </motion.section>
+                    )}
+
                     {activeTab === 'committees' && (
                         <motion.section 
                             key="committees"
@@ -580,40 +708,71 @@ const AutonomousPage = () => {
                                                 </div>
                                             )}
                                             {c.name === 'Academic Council' && (
-                                                <div className="mt-8 overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
-                                                    <div className="overflow-x-auto">
-                                                        <table className="w-full text-left border-collapse font-graphik text-sm">
-                                                            <thead>
-                                                                <tr className="bg-[#18357a] text-white">
-                                                                    <th className="py-3 px-6 font-semibold text-xs uppercase tracking-wider text-center w-1/3">Meeting No.</th>
-                                                                    <th className="py-3 px-6 font-semibold text-xs uppercase tracking-wider text-center w-1/3">Date</th>
-                                                                    <th className="py-3 px-6 font-semibold text-xs uppercase tracking-wider text-center w-1/3">Minutes of Meeting</th>
-                                                                </tr>
-                                                            </thead>
-                                                            <tbody>
-                                                                {[
-                                                                    { no: 'ACM-01', date: '08.07.2023', link: acm01 },
-                                                                    { no: 'ACM-02', date: '09.09.2023', link: acm02 },
-                                                                    { no: 'ACM-03', date: '23.01.2024', link: acm03 },
-                                                                    { no: 'ACM-04', date: '06.07.2024', link: acm04 },
-                                                                    { no: 'ACM-05', date: '11.01.2025', link: acm05 },
-                                                                    { no: 'ACM-06', date: '23.06.2025', link: acm06 },
-                                                                    { no: 'ACM-07', date: '11.10.2025', link: acm07 },
-                                                                    { no: 'ACM-08', date: '15.12.2025', link: acm08 },
-                                                                    { no: 'ACM-09', date: '16.05.2026', link: acm09 },
-                                                                ].map((row, index) => (
-                                                                    <tr key={index} className="odd:bg-white even:bg-[#f4f6fa] border-b border-slate-200/70 hover:bg-slate-100/80 transition-colors">
-                                                                        <td className="py-3 px-6 text-slate-700 text-center font-medium">{row.no}</td>
-                                                                        <td className="py-3 px-6 text-slate-700 text-center font-normal">{row.date}</td>
-                                                                        <td className="py-3 px-6 text-center">
-                                                                            <a href={row.link} target="_blank" rel="noopener noreferrer" className="text-[#18357a] font-semibold hover:text-[#ffc107] hover:underline text-xs">
-                                                                                Click here
-                                                                            </a>
-                                                                        </td>
+                                                <div className="mt-8 space-y-4">
+                                                    {/* Composition of Academic Council */}
+                                                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-4 rounded-xl bg-white border border-slate-200/80 shadow-sm">
+                                                        <div className="flex items-center gap-3">
+                                                            <div className="w-10 h-10 rounded-lg bg-[#18357a]/10 flex items-center justify-center text-[#18357a] shrink-0">
+                                                                <FileText size={20} />
+                                                            </div>
+                                                            <div>
+                                                                <h4 className="text-sm font-bold text-[#18357a]">Composition of Academic Council</h4>
+                                                                <p className="text-xs text-slate-500">Academic Year 2023–2026</p>
+                                                            </div>
+                                                        </div>
+                                                        <a 
+                                                            href={acmComposition} 
+                                                            target="_blank" 
+                                                            rel="noopener noreferrer" 
+                                                            style={{ color: '#ffffff' }}
+                                                            className="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-lg bg-[#18357a] hover:bg-[#12285a] !text-white text-xs font-semibold shadow-sm transition-all hover:scale-[1.02] shrink-0 cursor-pointer"
+                                                        >
+                                                            <Download size={13} className="!text-white shrink-0" style={{ color: '#ffffff' }} />
+                                                            <span className="!text-white font-semibold" style={{ color: '#ffffff' }}>View Composition</span>
+                                                        </a>
+                                                    </div>
+
+                                                    {/* Minutes of Meeting Table */}
+                                                    <div className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
+                                                        <div className="bg-slate-50/80 px-6 py-3 border-b border-slate-200 flex items-center justify-between">
+                                                            <h5 className="text-xs font-bold uppercase tracking-wider text-[#18357a]">
+                                                                Academic Council Minutes of Meeting (MOM)
+                                                            </h5>
+                                                        </div>
+                                                        <div className="overflow-x-auto">
+                                                            <table className="w-full text-left border-collapse font-graphik text-sm">
+                                                                <thead>
+                                                                    <tr className="bg-[#18357a] text-white">
+                                                                        <th className="py-3 px-6 font-semibold text-xs uppercase tracking-wider text-center w-1/3">Meeting No.</th>
+                                                                        <th className="py-3 px-6 font-semibold text-xs uppercase tracking-wider text-center w-1/3">Date</th>
+                                                                        <th className="py-3 px-6 font-semibold text-xs uppercase tracking-wider text-center w-1/3">Minutes of Meeting</th>
                                                                     </tr>
-                                                                ))}
-                                                            </tbody>
-                                                        </table>
+                                                                </thead>
+                                                                <tbody>
+                                                                    {[
+                                                                        { no: 'ACM-01', date: '08.07.2023', link: acm01 },
+                                                                        { no: 'ACM-02', date: '09.09.2023', link: acm02 },
+                                                                        { no: 'ACM-03', date: '23.01.2024', link: acm03 },
+                                                                        { no: 'ACM-04', date: '06.07.2024', link: acm04 },
+                                                                        { no: 'ACM-05', date: '11.01.2025', link: acm05 },
+                                                                        { no: 'ACM-06', date: '23.06.2025', link: acm06 },
+                                                                        { no: 'ACM-07', date: '11.10.2025', link: acm07 },
+                                                                        { no: 'ACM-08', date: '15.12.2025', link: acm08 },
+                                                                        { no: 'ACM-09', date: '16.05.2026', link: acm09 },
+                                                                    ].map((row, index) => (
+                                                                        <tr key={index} className="odd:bg-white even:bg-[#f4f6fa] border-b border-slate-200/70 hover:bg-slate-100/80 transition-colors">
+                                                                            <td className="py-3 px-6 text-slate-700 text-center font-medium">{row.no}</td>
+                                                                            <td className="py-3 px-6 text-slate-700 text-center font-normal">{row.date}</td>
+                                                                            <td className="py-3 px-6 text-center">
+                                                                                <a href={row.link} target="_blank" rel="noopener noreferrer" className="text-[#18357a] font-semibold hover:text-[#ffc107] hover:underline text-xs">
+                                                                                    Click here
+                                                                                </a>
+                                                                            </td>
+                                                                        </tr>
+                                                                    ))}
+                                                                </tbody>
+                                                            </table>
+                                                        </div>
                                                     </div>
                                                 </div>
                                             )}
@@ -713,9 +872,11 @@ const AutonomousPage = () => {
                                     { title: 'MBA', file: mbaReg },
                                     { title: 'MBA (IEV)', file: mbaIevReg }
                                 ].map((reg, i) => (
-                                    <button 
+                                    <a 
                                         key={i} 
-                                        onClick={() => window.open(reg.file, '_blank')}
+                                        href={reg.file}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
                                         className="flex items-center gap-3.5 p-4 bg-white border border-slate-200/80 rounded-xl shadow-xs hover:border-[#18357a]/40 hover:bg-slate-50 transition-all group w-full text-left cursor-pointer"
                                     >
                                         <div className="w-9 h-9 bg-red-50 rounded-lg flex items-center justify-center text-red-500 shrink-0 group-hover:bg-red-500 group-hover:text-white transition-all">
@@ -725,7 +886,7 @@ const AutonomousPage = () => {
                                             <p className="text-xs sm:text-sm font-semibold text-[#18357a] leading-tight">{reg.title}</p>
                                         </div>
                                         <ExternalLink size={14} className="text-slate-400 group-hover:text-[#18357a] transition-colors shrink-0" />
-                                    </button>
+                                    </a>
                                 ))}
                             </div>
                         </motion.section>
@@ -758,7 +919,7 @@ const AutonomousPage = () => {
                                         name: 'Computer Science and Engineering',
                                         code: 'CSE',
                                         syllabus: [
-                                            { title: 'UG Syllabus (I - VI Sem)', file: cseUgSyllabus },
+                                            { title: 'UG Syllabus (I - VIII Sem)', file: cseUgSyllabus },
                                             { title: 'PG Syllabus (I - IV Sem)', file: csePgSyllabus }
                                         ]
                                     },
@@ -766,7 +927,7 @@ const AutonomousPage = () => {
                                         name: 'Electronics and Communication Engineering',
                                         code: 'ECE',
                                         syllabus: [
-                                            { title: 'UG Syllabus (I - VI Sem)', file: eceUgSyllabus },
+                                            { title: 'UG Syllabus (I - VIII Sem)', file: eceUgSyllabus },
                                             { title: 'PG Syllabus (I - IV Sem)', file: ecePgSyllabus }
                                         ]
                                     },
@@ -774,7 +935,7 @@ const AutonomousPage = () => {
                                         name: 'Electrical and Electronics Engineering',
                                         code: 'EEE',
                                         syllabus: [
-                                            { title: 'UG Syllabus (I - VI Sem)', file: eeeUgSyllabus },
+                                            { title: 'UG Syllabus (I - VIII Sem)', file: eeeUgSyllabus },
                                             { title: 'PG Syllabus (I - IV Sem)', file: eeePgSyllabus }
                                         ]
                                     },
@@ -782,7 +943,7 @@ const AutonomousPage = () => {
                                         name: 'Mechanical Engineering',
                                         code: 'MECH',
                                         syllabus: [
-                                            { title: 'UG Syllabus (I - VI Sem)', file: mechUgSyllabus },
+                                            { title: 'UG Syllabus (I - VIII Sem)', file: mechUgSyllabus },
                                             { title: 'PG Syllabus (I - IV Sem)', file: mechPgSyllabus }
                                         ]
                                     },
@@ -790,28 +951,28 @@ const AutonomousPage = () => {
                                         name: 'Information Technology',
                                         code: 'IT',
                                         syllabus: [
-                                            { title: 'UG Syllabus (I - VI Sem)', file: itSyllabus }
+                                            { title: 'UG Syllabus (I - VIII Sem)', file: itSyllabus }
                                         ]
                                     },
                                     {
                                         name: 'Civil Engineering',
                                         code: 'CIVIL',
                                         syllabus: [
-                                            { title: 'UG Syllabus (I - VI Sem)', file: civilSyllabus }
+                                            { title: 'UG Syllabus (I - VIII Sem)', file: civilSyllabus }
                                         ]
                                     },
                                     {
                                         name: 'Artificial Intelligence & Data Science',
                                         code: 'AI&DS',
                                         syllabus: [
-                                            { title: 'UG Syllabus (I - VI Sem)', file: aidsSyllabus }
+                                            { title: 'UG Syllabus (I - VIII Sem)', file: aidsSyllabus }
                                         ]
                                     },
                                     {
                                         name: 'Computer Science & Business Systems',
                                         code: 'CSBS',
                                         syllabus: [
-                                            { title: 'UG Syllabus (I - VI Sem)', file: csbsSyllabus }
+                                            { title: 'UG Syllabus (I - VIII Sem)', file: csbsSyllabus }
                                         ]
                                     },
                                     {
@@ -839,7 +1000,7 @@ const AutonomousPage = () => {
                                         name: 'Master of Computer Applications',
                                         code: 'MCA',
                                         syllabus: [
-                                            { title: 'PG Syllabus (I - II Sem)', file: mcaSyllabus }
+                                            { title: 'PG Syllabus (I - IV Sem)', file: mcaSyllabus }
                                         ]
                                     }
                                 ].map((dept, i) => (
@@ -850,14 +1011,17 @@ const AutonomousPage = () => {
                                             </div>
                                             <div className="space-y-2">
                                                 {dept.syllabus.map((syl, idx) => (
-                                                    <button 
+                                                    <a 
                                                         key={idx} 
-                                                        onClick={() => window.open(syl.file, '_blank')}
+                                                        href={syl.file}
+                                                        target="_blank"
+                                                        rel="noopener noreferrer"
                                                         className="flex items-center gap-3 w-full p-2.5 bg-slate-50 hover:bg-red-50/60 hover:text-red-600 rounded-lg text-slate-700 text-xs font-medium transition-all group border border-slate-100 hover:border-red-100 cursor-pointer"
                                                     >
                                                         <FileText size={16} className="text-red-500 shrink-0 group-hover:scale-105 transition-transform" />
                                                         <span className="flex-1 text-left leading-relaxed">{syl.title}</span>
-                                                    </button>
+                                                        <Download size={13} className="text-slate-400 group-hover:text-red-500 ml-auto shrink-0 transition-colors" />
+                                                    </a>
                                                 ))}
                                             </div>
                                         </div>
