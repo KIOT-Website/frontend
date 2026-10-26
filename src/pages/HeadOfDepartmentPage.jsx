@@ -39,9 +39,9 @@ import sakthivelImg from '../assets/dir and hod/Mr.D.Sakthivel.webp'
 const directors = [
   { name: "Dr. Thangavel M", role: "Director – CDT", image: thangavelImg, initials: "MT" },
   { name: "Dr. Stephen A", role: "Director – MBA", image: stephenImg, initials: "AS" },
-  { name: "Dr. Rajendran P", role: "Director – Placement & III", image: rajendranImg, initials: "PR" },
+  { name: "Dr. Rajendran P", role: "Director – Placement & IR", image: rajendranImg, initials: "PR" },
   { name: "Dr. Navaneethankrishnan P", role: "Director – Student Affairs", image: navaneethankrishnanImg, initials: "PN" },
-  { name: "Dr. Kumar R", role: "Director – CDDA", image: rkumarImg, initials: "RK" },
+  { name: "Dr. Kumar R", role: "Director – R&D and Consultancy", image: rkumarImg, initials: "RK" },
   { name: "Dr. Ilangkumaran M", role: "Controller of Examinations", image: ilangkumaranImg, initials: "MI" },
   { name: "Dr. Kalpanadevi S", role: "Director – CDDA", image: kalpanadeviImg, initials: "SK" },
   { name: "Dr. Shanmuga Sundaram P", role: "Director – Outreach & Admissions", image: shanmugasundaramImg, initials: "PS" },
@@ -97,7 +97,7 @@ export default function HeadOfDepartmentPage() {
           className="text-center max-w-3xl mx-auto space-y-3 mb-6"
         >
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-graphik font-semibold text-[#224292] mb-4 tracking-tighter leading-tight">
-            Heads of the <span className="text-[#ffc107]">Institution</span>
+            Heads of the <span className="text-[#ffc107]">Institution</span> <span className="text-2xl md:text-3xl lg:text-4xl font-normal text-slate-500 block sm:inline">(Institutional Leadership)</span>
           </h1>
 
           <div className="flex items-center justify-center gap-2 mb-6 md:mb-8">
@@ -169,9 +169,14 @@ export default function HeadOfDepartmentPage() {
 
 
             {/* Message Description */}
-            <p className="text-slate-600 text-[13px] sm:text-[13.5px] leading-relaxed text-justify font-normal">
-              At KIOT, we have rich experience in Engineering Education in India and abroad. We believe in identifying individual talents, nurturing them and transforming them into world class engineers and professionals. If you are prepared to be a path breaking professional poised to make miracles on the earth, the right destination is KIOT. Learn from the masters who know nothing less than excellence. Come on; let us all make a happy heaven on the earth.
-            </p>
+            <div className="text-slate-600 text-[13px] sm:text-[13.5px] leading-relaxed text-justify font-normal space-y-2 mt-3">
+              <p>
+                1. At KIOT, we hold deep expertise in engineering education, spanning both Indian and global landscapes.
+              </p>
+              <p>
+                We believe in identifying individual talents, nurturing them and transforming them into world class engineers and professionals. If you are prepared to be a path breaking professional poised to make miracles on the earth, the right destination is KIOT. Learn from the masters who know nothing less than excellence. Come on; let us all make a happy heaven on the earth.
+              </p>
+            </div>
 
             {/* Signature */}
             <div className="mt-4 pt-2 border-t border-slate-100 flex flex-col items-end self-end">

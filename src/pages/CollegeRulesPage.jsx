@@ -39,7 +39,7 @@ const CollegeRulesPage = () => {
         "Students must bring necessary materials such as calculators, drawing instruments, charts, and observation notebooks for laboratory sessions, in accordance with the academic schedule.",
         "Students are expected to check the department notice board, e-mail, WhatsApp group regularly to stay informed about programs, announcements and notifications.",
         "Loitering in corridors, under trees, sitting on staircases, or roaming outside classrooms during class hours is strictly prohibited.",
-        "Students must dispose the waste properly by using the dustbins placed at all places.",
+        "Students must dispose the waste properly into the dustbins placed at all places.",
         "Students are advised to switch off fans and lights when leaving classrooms and laboratories to conserve energy.",
         "Classroom furniture must not be damaged, moved, or displaced. Overhead or LCD projectors installed in classrooms should not be tampered with.",
         "Acts such as scribbling or defacing walls, college buses, doors, or damaging furniture are considered serious disciplinary violations and are strictly prohibited.",

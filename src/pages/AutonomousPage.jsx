@@ -329,7 +329,7 @@ const AutonomousPage = () => {
                                         Knowledge Institute of Technology adopts a flexible Choice Based Credit System (CBCS), offering students opportunities to explore elective courses, interdisciplinary learning, internships, industrial training, project-based learning, value-added courses, and professional certifications. Modern teaching methodologies, digital learning platforms, continuous assessment practices, and experiential learning techniques are incorporated to create an engaging and effective academic environment.
                                     </p>
                                     <p>
-                                        The institution also promotes research culture, entrepreneurship, and innovation through dedicated centres, industry collaborations, and advanced laboratory facilities. With experienced faculty members and a strong academic ecosystem, KIOT prepares students to become competent professionals, responsible citizens, and future leaders capable of meeting global challenges with confidence and excellence.
+                                        The institution also promotes research culture, entrepreneurship, innovation through dedicated centres, industry collaborations, and advanced laboratory facilities. With experienced faculty members and a strong academic ecosystem, KIOT prepares students to become competent professionals, responsible citizens, and future leaders capable of meeting global challenges with confidence and excellence.
                                     </p>
                                 </div>
 

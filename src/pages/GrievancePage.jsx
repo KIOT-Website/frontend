@@ -202,7 +202,7 @@ export default function GrievancePage() {
   const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000'
 
   useEffect(() => {
-    document.title = 'Grievance Form | Knowledge Institute of Technology (KIOT)'
+    document.title = 'Grievances Redressal Form | Knowledge Institute of Technology (KIOT)'
     window.scrollTo({ top: 0, behavior: 'instant' })
   }, [])
 
@@ -348,7 +348,7 @@ export default function GrievancePage() {
           <img src={logo} alt="KIOT" className="h-10 sm:h-12 md:h-20 w-auto mx-auto mb-3 sm:mb-4 md:mb-8 invert brightness-0" />
           <div className="space-y-1">
             <h1 className="text-2xl sm:text-3xl md:text-6xl font-black text-white tracking-wider leading-none font-display">
-              GRIEVANCE FORM
+              GRIEVANCES REDRESSAL FORM
             </h1>
           </div>
         </div>

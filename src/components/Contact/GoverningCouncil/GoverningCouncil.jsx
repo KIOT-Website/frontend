@@ -148,9 +148,12 @@ const GoverningCouncil = () => {
         {/* Standardized Header */}
         <div className="text-center mb-8">
           <div className="font-graphik">
-            <h1 className="text-3xl md:text-4xl lg:text-5xl font-graphik font-semibold text-[#224292] mb-6 tracking-tighter leading-tight">
+            <h1 className="text-3xl md:text-4xl lg:text-5xl font-graphik font-semibold text-[#224292] mb-3 tracking-tighter leading-tight">
               Governing <span className="text-[#ffc107]">Council</span>
             </h1>
+            <p className="text-sm md:text-[15px] text-slate-500 font-normal">
+              KIOT Campus, NH-544, Kakapalayam, Salem, Tamil Nadu – 637 504 India.
+            </p>
           </div>
         </div>
 

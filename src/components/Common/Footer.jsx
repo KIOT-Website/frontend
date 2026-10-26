@@ -40,7 +40,7 @@ const Footer = () => {
         { name: 'Exams', href: '/coe' },
         { name: 'Research & Innovations', href: '/research-innovation/research' },
         { name: 'Campus Essentials', href: '/resources/campus-life' },
-        { name: 'Grievance', href: '/grievance' },
+        { name: 'Grievances Redressal', href: '/grievance' },
         { name: 'AU – Grievance Portal Link', href: 'https://www.auegov.ac.in/GrievancePortal/' },
       ]
     },
