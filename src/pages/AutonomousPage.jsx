@@ -707,75 +707,7 @@ const AutonomousPage = () => {
                                                     </div>
                                                 </div>
                                             )}
-                                            {c.name === 'Academic Council' && (
-                                                <div className="mt-8 space-y-4">
-                                                    {/* Composition of Academic Council */}
-                                                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-4 rounded-xl bg-white border border-slate-200/80 shadow-sm">
-                                                        <div className="flex items-center gap-3">
-                                                            <div className="w-10 h-10 rounded-lg bg-[#18357a]/10 flex items-center justify-center text-[#18357a] shrink-0">
-                                                                <FileText size={20} />
-                                                            </div>
-                                                            <div>
-                                                                <h4 className="text-sm font-bold text-[#18357a]">Composition of Academic Council</h4>
-                                                                <p className="text-xs text-slate-500">Academic Year 2023–2026</p>
-                                                            </div>
-                                                        </div>
-                                                        <a 
-                                                            href={acmComposition} 
-                                                            target="_blank" 
-                                                            rel="noopener noreferrer" 
-                                                            style={{ color: '#ffffff' }}
-                                                            className="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-lg bg-[#18357a] hover:bg-[#12285a] !text-white text-xs font-semibold shadow-sm transition-all hover:scale-[1.02] shrink-0 cursor-pointer"
-                                                        >
-                                                            <Download size={13} className="!text-white shrink-0" style={{ color: '#ffffff' }} />
-                                                            <span className="!text-white font-semibold" style={{ color: '#ffffff' }}>View Composition</span>
-                                                        </a>
-                                                    </div>
 
-                                                    {/* Minutes of Meeting Table */}
-                                                    <div className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm">
-                                                        <div className="bg-slate-50/80 px-6 py-3 border-b border-slate-200 flex items-center justify-between">
-                                                            <h5 className="text-xs font-bold uppercase tracking-wider text-[#18357a]">
-                                                                Academic Council Minutes of Meeting (MOM)
-                                                            </h5>
-                                                        </div>
-                                                        <div className="overflow-x-auto">
-                                                            <table className="w-full text-left border-collapse font-graphik text-sm">
-                                                                <thead>
-                                                                    <tr className="bg-[#18357a] text-white">
-                                                                        <th className="py-3 px-6 font-semibold text-xs uppercase tracking-wider text-center w-1/3">Meeting No.</th>
-                                                                        <th className="py-3 px-6 font-semibold text-xs uppercase tracking-wider text-center w-1/3">Date</th>
-                                                                        <th className="py-3 px-6 font-semibold text-xs uppercase tracking-wider text-center w-1/3">Minutes of Meeting</th>
-                                                                    </tr>
-                                                                </thead>
-                                                                <tbody>
-                                                                    {[
-                                                                        { no: 'ACM-01', date: '08.07.2023', link: acm01 },
-                                                                        { no: 'ACM-02', date: '09.09.2023', link: acm02 },
-                                                                        { no: 'ACM-03', date: '23.01.2024', link: acm03 },
-                                                                        { no: 'ACM-04', date: '06.07.2024', link: acm04 },
-                                                                        { no: 'ACM-05', date: '11.01.2025', link: acm05 },
-                                                                        { no: 'ACM-06', date: '23.06.2025', link: acm06 },
-                                                                        { no: 'ACM-07', date: '11.10.2025', link: acm07 },
-                                                                        { no: 'ACM-08', date: '15.12.2025', link: acm08 },
-                                                                        { no: 'ACM-09', date: '16.05.2026', link: acm09 },
-                                                                    ].map((row, index) => (
-                                                                        <tr key={index} className="odd:bg-white even:bg-[#f4f6fa] border-b border-slate-200/70 hover:bg-slate-100/80 transition-colors">
-                                                                            <td className="py-3 px-6 text-slate-700 text-center font-medium">{row.no}</td>
-                                                                            <td className="py-3 px-6 text-slate-700 text-center font-normal">{row.date}</td>
-                                                                            <td className="py-3 px-6 text-center">
-                                                                                <a href={row.link} target="_blank" rel="noopener noreferrer" className="text-[#18357a] font-semibold hover:text-[#ffc107] hover:underline text-xs">
-                                                                                    Click here
-                                                                                </a>
-                                                                            </td>
-                                                                        </tr>
-                                                                    ))}
-                                                                </tbody>
-                                                            </table>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            )}
                                         </div>
                                     </div>
                                 ))}
