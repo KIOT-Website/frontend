@@ -32,7 +32,7 @@ const placementStats = [
   {
     title: "AVERAGE SALARY",
     value: "4.10 LPA",
-    description: "Strong career growth for all students.",
+    description: "Strong career growth for all graduates.",
     icon: IndianRupee,
     theme: "yellow",
   },

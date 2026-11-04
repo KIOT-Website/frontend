@@ -177,7 +177,7 @@ const Contact = () => {
             transition={{ delay: 0.1 }}
             className="text-base sm:text-lg font-medium text-slate-200 leading-relaxed max-w-2xl mx-auto"
           >
-            Connect directly with KIOT Salem's admissions team, department heads, administrative offices, and hostel desks.
+            Connect directly with KIOT admission team, department heads, administrative offices, and hostel desks.
           </motion.p>
         </div>
       </section>

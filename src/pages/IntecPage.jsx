@@ -206,7 +206,7 @@ export default function IntecPage() {
             </h1>
 
             <p className="font-bold tracking-wide uppercase" style={{ fontSize: 'clamp(1rem, 2vw, 1.25rem)', color: '#ffffff', letterSpacing: '0.05em' }}>
-              Association of Electronics & Communication Engineers
+              Intellectual Technocrats of Electronics and Communication
             </p>
           </motion.div>
         </div>
@@ -229,11 +229,11 @@ export default function IntecPage() {
             </div>
 
             <h2 className="font-extrabold tracking-tight leading-tight" style={{ fontSize: 'clamp(1.4rem, 2.5vw, 1.85rem)', color: '#224292' }}>
-              Association of Electronics & Communication Engineers
+              Intellectual Technocrats of Electronics and Communication
             </h2>
 
             <p className="text-[14px] font-normal text-slate-800 leading-[25.2px] text-justify">
-              The Association of Electronics and Communication Engineers (INTEC) is a vibrant student-driven platform established to foster technical excellence, innovation, and professional growth in the fields of electronics and communication engineering. INTEC provides an active forum for students to explore modern technologies including VLSI design, embedded systems, telecommunications, signal processing, IoT, and intelligent hardware solutions through workshops, symposiums, guest lectures, and competitions.
+              The Intellectual Technocrats of Electronics and Communication (INTEC) is a vibrant student-driven platform established to foster technical excellence, innovation, and professional growth in the fields of Electronics and Communication Engineering. INTEC provides an active forum for students to explore modern technologies including VLSI design, embedded systems, telecommunications, signal processing, IoT, and intelligent hardware solutions through workshops, symposiums, guest lectures, and competitions.
             </p>
 
             <p className="text-[14px] font-normal text-slate-800 leading-[25.2px] text-justify">

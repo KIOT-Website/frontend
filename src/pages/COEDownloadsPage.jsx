@@ -67,7 +67,7 @@ const COEDownloadsPage = () => {
                 <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-12">
                     <div className="max-w-2xl">
                         <h1 className="text-4xl lg:text-5xl font-black text-[#224292] tracking-tight leading-tight">
-                            Exams <span className="text-[#ffc107]">Downloads</span>
+                            Downloadable <span className="text-[#ffc107]">Resources</span>
                         </h1>
                     </div>
 

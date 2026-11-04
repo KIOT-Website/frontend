@@ -233,7 +233,7 @@ const ResearchPage = () => {
                             className="md:col-span-12 text-center flex flex-col items-center mx-auto"
                         >
                             <h1 className="text-3xl lg:text-4xl font-black text-white leading-tight mb-3 tracking-tight text-center">
-                                Research & <span className="text-[#ffc107]">Innovations</span>
+                                Research & <span className="text-[#ffc107]">Innovation</span>
                             </h1>
                             <div className="h-1 w-16 bg-[#ffc107] mb-6 mx-auto" />
                             
@@ -245,7 +245,7 @@ const ResearchPage = () => {
                 </div>
             </div>
 
-            {/* ── Departmentwise Research Initiatives Section ── */}
+            {/* ── Department-wise Research Initiatives Section ── */}
             <div className="max-w-[1400px] mx-auto px-6 pb-20">
 
                 {/* Header with Content on Left & KIOT_RIR.pdf on Right */}
@@ -260,7 +260,7 @@ const ResearchPage = () => {
                         {/* Left Side: Title & Description */}
                         <div className="max-w-3xl text-left">
                             <h2 className="text-3xl lg:text-4xl font-extrabold text-[#224292] leading-tight mb-3 tracking-tight font-graphik">
-                                Departmentwise{' '}
+                                Department-wise{' '}
                                 <span className="text-[#ffc107]">Research Initiatives</span>
                             </h2>
                             <div className="h-1 w-20 rounded-full bg-[#ffc107] mb-4" />

@@ -821,186 +821,28 @@ export default function WecCellPage() {
         </motion.div>
       </div>
 
-      {/* ─── INTERNAL COMMITTEE SECTION ─── */}
+      {/* ─── LINK TO DETACHED INTERNAL COMMITTEE PAGE ─── */}
       <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-10 mt-16 mb-16">
-        <div className="text-center max-w-4xl mx-auto mb-8">
-          <h2 className="font-black tracking-tight text-[#224292]" style={{ fontSize: 'clamp(1.4rem, 3vw, 2.1rem)' }}>
-            Internal Committee (IC)
-          </h2>
-          <p className="font-bold text-slate-600 mt-2 text-sm sm:text-base">
-            (As per POSH Act 2013) <br className="hidden sm:block" />
-            (The Sexual Harassment (Prevention, Prohibition and Redressal) Act 2013)
-          </p>
-          <div className="w-20 h-1.5 rounded-full mx-auto mt-4" style={{ backgroundColor: '#ffc107' }} />
-        </div>
-
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="bg-white rounded-2xl shadow-xl shadow-slate-200/50 border border-slate-200 p-6 md:p-10 max-w-5xl mx-auto"
-        >
-          <p className="text-slate-700 leading-relaxed text-justify sm:text-left text-sm sm:text-base mb-8">
-            Knowledge Institute of Technology, Salem, an autonomous institution, is dedicated to fostering a secure academic and professional environment for all its women students and employees. In strict compliance with the guidelines stipulated by the University Grants Commission (UGC) and the All India Council for Technical Education (AICTE), and in accordance with the Sexual Harassment of Women at Workplace (Prevention, Prohibition & Redressal) Act, 2013, an Internal Committee was formally constituted at the institution in 2018.
-          </p>
-
-          <div className="space-y-8">
-            <div>
-              <h3 className="font-bold text-[#224292] text-lg mb-4 flex items-center gap-2">
-                <Target size={20} className="text-[#ffc107]" /> Objectives
-              </h3>
-              <ul className="space-y-3">
-                <li className="flex items-start gap-3">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#ffc107] mt-2 shrink-0"></span>
-                  <span className="text-slate-700 text-sm sm:text-base leading-relaxed">
-                    To provide a safe, secure and congenial atmosphere to all the women students and staff members of the institution.
-                  </span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#ffc107] mt-2 shrink-0"></span>
-                  <span className="text-slate-700 text-sm sm:text-base leading-relaxed">
-                    To provide a neutral, confidential and supportive environment for members of the campus who may have been sexually harassed.
-                  </span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#ffc107] mt-2 shrink-0"></span>
-                  <span className="text-slate-700 text-sm sm:text-base leading-relaxed">
-                    The Internal Committee (IC) aims to eliminate workplace sexual harassment by raising awareness on the Sexual Harassment of Women at Workplace (Prevention, Prohibition & Redressal) Act, 2013 (POSH Act) to all the students and employees.
-                  </span>
-                </li>
-              </ul>
-            </div>
-
-            <div>
-              <h3 className="font-bold text-[#224292] text-lg mb-4 flex items-center gap-2">
-                <Briefcase size={20} className="text-[#ffc107]" /> Roles and Responsibilities
-              </h3>
-              <ul className="space-y-3">
-                <li className="flex items-start gap-3">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#ffc107] mt-2 shrink-0"></span>
-                  <span className="text-slate-700 text-sm sm:text-base leading-relaxed">
-                    Formulate and widely disseminate an internal policy or declaration for prohibition, prevention and redressal of sexual harassment at the workplace.
-                  </span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#ffc107] mt-2 shrink-0"></span>
-                  <span className="text-slate-700 text-sm sm:text-base leading-relaxed">
-                    Conduct awareness activities like trainings, seminars etc., to sensitize students and employees about Sexual Harassment Act. 2013.
-                  </span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#ffc107] mt-2 shrink-0"></span>
-                  <span className="text-slate-700 text-sm sm:text-base leading-relaxed">
-                    Create awareness among all students and employees of the institution about SH Act 2013 by organizing workshop, lecture, poster, etc.
-                  </span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#ffc107] mt-2 shrink-0"></span>
-                  <span className="text-slate-700 text-sm sm:text-base leading-relaxed">
-                    Implement Zero Tolerance Policy (ZTP) against sexual harassment in the institution.
-                  </span>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </motion.div>
-
-        {/* IC Members Table */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xl shadow-slate-200/50 max-w-5xl mx-auto mt-12"
-        >
-          <div className="overflow-x-auto">
-            <table className="w-full text-left border-collapse">
-              <thead>
-                <tr className="bg-[#224292] text-white">
-                  <th className="px-6 py-4 text-[11px] font-bold uppercase tracking-wider text-center w-20 border-r border-white/10">S.No.</th>
-                  <th className="px-6 py-4 text-[11px] font-bold uppercase tracking-wider border-r border-white/10">Name</th>
-                  <th className="px-6 py-4 text-[11px] font-bold uppercase tracking-wider border-r border-white/10">Affiliation</th>
-                  <th className="px-6 py-4 text-[11px] font-bold uppercase tracking-wider border-r border-white/10">Position</th>
-                  <th className="px-6 py-4 text-[11px] font-bold uppercase tracking-wider">Contact Details</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-slate-100">
-                {internalCommitteeMembers.map((member, idx) => (
-                  <tr
-                    key={idx}
-                    className={`group transition-colors ${idx % 2 === 0 ? 'bg-black/[0.01]' : 'bg-transparent'} hover:bg-[#ffc107]/5`}
-                  >
-                    <td className="px-6 py-4 text-center text-sm font-bold text-[#224292] border-r border-slate-100">{member.sno}</td>
-                    <td className="px-6 py-4 text-sm font-bold text-slate-800 border-r border-slate-100 whitespace-nowrap">{member.name}</td>
-                    <td className="px-6 py-4 text-sm text-slate-600 font-medium border-r border-slate-100 whitespace-nowrap">{member.affiliation}</td>
-                    <td className="px-6 py-4 text-sm text-slate-600 font-medium border-r border-slate-100 whitespace-nowrap">{member.position}</td>
-                    <td className="px-6 py-4 text-sm font-bold text-[#224292]">{member.contact}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </motion.div>
-
-        {/* Additional Details Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-12 max-w-5xl mx-auto">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="bg-white rounded-2xl shadow-xl shadow-slate-200/50 border border-slate-200 p-6 md:p-8"
-          >
-            <h3 className="font-bold text-[#224292] text-lg mb-6 pb-4 border-b border-slate-100 flex items-center gap-2">
-              <UserCheck size={20} className="text-[#ffc107]" /> Tenure of IC Members
+        <div className="bg-gradient-to-r from-[#224292] to-[#1a3478] rounded-2xl p-6 sm:p-8 text-white flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl border border-blue-900/40">
+          <div className="space-y-2 text-center md:text-left">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 text-[#ffc107] text-xs font-bold uppercase tracking-wider">
+              <Shield size={14} /> Statutory Committee
+            </span>
+            <h3 className="text-xl sm:text-2xl font-black text-white">
+              Internal Committee <span className="text-[#ffc107]">(IC)</span>
             </h3>
-            <div className="space-y-4">
-              <div className="flex justify-between items-center bg-slate-50 p-4 rounded-xl border border-slate-100">
-                <span className="font-semibold text-slate-700">Internal members</span>
-                <span className="font-bold text-[#224292] bg-blue-100/50 px-3 py-1 rounded-full text-sm">3 years</span>
-              </div>
-              <div className="flex justify-between items-center bg-slate-50 p-4 rounded-xl border border-slate-100">
-                <span className="font-semibold text-slate-700">External Members</span>
-                <span className="font-bold text-[#224292] bg-blue-100/50 px-3 py-1 rounded-full text-sm">3 Years</span>
-              </div>
-            </div>
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.1 }}
-            className="bg-white rounded-2xl shadow-xl shadow-slate-200/50 border border-slate-200 p-6 md:p-8"
+            <p className="text-sm text-slate-200 max-w-2xl leading-relaxed">
+              Constituted under the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 (POSH Act) to maintain zero tolerance against sexual harassment and ensure campus safety.
+            </p>
+          </div>
+          <a
+            href="/resources/student-life/ic"
+            className="px-6 py-3.5 bg-[#ffc107] hover:bg-white text-[#224292] font-black rounded-xl text-xs uppercase tracking-wider transition-all duration-300 shadow-md shrink-0 text-center"
           >
-            <h3 className="font-bold text-[#224292] text-lg mb-6 pb-4 border-b border-slate-100 flex items-center gap-2">
-              <Target size={20} className="text-[#ffc107]" /> Frequency of Meeting
-            </h3>
-            <div className="space-y-4">
-              <p className="font-bold text-[#224292] text-center bg-blue-50 p-3 rounded-xl text-sm border border-blue-100">
-                3 meetings per year (or more frequently, if needed)
-              </p>
-              <ul className="space-y-3 mt-4">
-                <li className="flex items-start gap-3">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#ffc107] mt-2 shrink-0"></span>
-                  <span className="text-slate-700 text-sm leading-relaxed">
-                    Activities plan for the current academic year
-                  </span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#ffc107] mt-2 shrink-0"></span>
-                  <span className="text-slate-700 text-sm leading-relaxed">
-                    Issues on SH, grievances, etc.
-                  </span>
-                </li>
-              </ul>
-            </div>
-          </motion.div>
+            View IC Details & Members &rarr;
+          </a>
         </div>
-
       </div>
-
     </div>
   )
 }

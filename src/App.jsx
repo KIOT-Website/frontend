@@ -122,6 +122,7 @@ const HumanResourceManagementClubPage = safeLazy(() => import('./pages/HumanReso
 const SmartOperationsLogisticsClubPage = safeLazy(() => import('./pages/SmartOperationsLogisticsClubPage'))
 const EdcCellPage = safeLazy(() => import('./pages/EdcCellPage'))
 const WecCellPage = safeLazy(() => import('./pages/WecCellPage'))
+const InternalCommitteePage = safeLazy(() => import('./pages/InternalCommitteePage'))
 const MmaPage = safeLazy(() => import('./pages/MmaPage'))
 const DepartmentAssociationsPage = safeLazy(() => import('./pages/DepartmentAssociationsPage'))
 const CommonCentersPage = safeLazy(() => import('./pages/CommonCentersPage'))
@@ -967,6 +968,14 @@ function App() {
         title: "Women Empowerment Cell (WEC) | KIOT",
         desc: "Explore activities, health awareness workshops, safety initiatives, and leadership development programs by WEC at KIOT."
       },
+      "/student-life/ic": {
+        title: "Internal Committee (IC) - POSH Act | KIOT",
+        desc: "Learn about the Internal Committee (IC) constituted under the POSH Act 2013 at Knowledge Institute of Technology (KIOT) Salem."
+      },
+      "/resources/student-life/ic": {
+        title: "Internal Committee (IC) - POSH Act | KIOT",
+        desc: "Learn about the Internal Committee (IC) constituted under the POSH Act 2013 at Knowledge Institute of Technology (KIOT) Salem."
+      },
       "/resources/student-life/wec-cell": {
         title: "Women Empowerment Cell (WEC) | KIOT",
         desc: "Explore activities, health awareness workshops, safety initiatives, and leadership development programs by WEC at KIOT."
@@ -1345,6 +1354,8 @@ function App() {
                   <Route path="/resources/student-life/edc-cell" element={<EdcCellPage />} />
                   <Route path="/student-life/wec-cell" element={<WecCellPage />} />
                   <Route path="/resources/student-life/wec-cell" element={<WecCellPage />} />
+                  <Route path="/student-life/ic" element={<InternalCommitteePage />} />
+                  <Route path="/resources/student-life/ic" element={<InternalCommitteePage />} />
                   <Route path="/student-life/mma-salem" element={<MmaPage />} />
                   <Route path="/resources/student-life/mma-salem" element={<MmaPage />} />
                   <Route path="/student-life/acm" element={<AcmPage />} />

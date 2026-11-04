@@ -819,7 +819,7 @@ const IdeaLabPage = () => {
                             { title: "Prototype Development", desc: "To provide all facilities under one roof of the conversion of an IDEA into a prototype.", icon: Box, color: "#1e3c8a" },
                             { title: "21st Century Skills", desc: "To train in the 21st century skills – critical thinking, innovative problem – solving, collaboration and team work.", icon: Brain, color: "#f59e0b" },
                             { title: "Experiential Learning", desc: "To provide a platform for interdisciplinary experiential learning.", icon: Globe, color: "#3b82f6" },
-                            { title: "Collaborative Environment", desc: "To enable a collaborative environment for Institute – Industry – Faculty – student towards nation building.", icon: Handshake, color: "#f59e0b" }
+                            { title: "Collaborative Environment", desc: "To enable a collaborative environment for Institute – Industry – Faculty – Student towards nation building.", icon: Handshake, color: "#f59e0b" }
                         ].map((obj, i) => (
                             <motion.div
                                 key={i}

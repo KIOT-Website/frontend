@@ -70,7 +70,7 @@ const cseSupervisors = [
     {
         id: 1,
         name: "Dr. P. Rajendran",
-        role: "Professor & Director - Placement & III",
+        role: "Professor & Director - Placement & IR",
         university: "Anna University",
         department: "CSE",
         researchArea: "Image Mining, Data Mining",

@@ -323,7 +323,7 @@ export default function IQACPage() {
                  { id: "03", name: "Mr.V.Suresh Kumar", desc: "Treasurer, KIOT Trust", pos: "Member from Management", contact: "90955 40346" },
                  { id: "04", name: "Dr.M.Thangavel", desc: "Director / CDT, KIOT", pos: "Teaching Faculty", contact: "97900 71717" },
                  { id: "05", name: "Dr.A.Stephen", desc: "Director / MBA, KIOT", pos: "Teaching Faculty", contact: "96009 91166" },
-                 { id: "06", name: "Dr.P.Rajendran", desc: "Director / Placement & III, KIOT", pos: "Teaching Faculty", contact: "99941 33333" },
+                 { id: "06", name: "Dr.P.Rajendran", desc: "Director / Placement & IR, KIOT", pos: "Teaching Faculty", contact: "99941 33333" },
                  { id: "07", name: "Dr.P.Navaneethankrishnan", desc: "Director / Student Affairs, KIOT", pos: "Teaching Faculty", contact: "98429 50323" },
                  { id: "08", name: "Dr.R.Kumar", desc: "Director / R&D & Consultancy, KIOT", pos: "Teaching Faculty", contact: "98843 41010" },
                  { id: "09", name: "Dr.M.Ilangkumaran", desc: "Controller of Examination, KIOT", pos: "Teaching Faculty", contact: "98428 88889" },

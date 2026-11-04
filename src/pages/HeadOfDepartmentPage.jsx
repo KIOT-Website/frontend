@@ -97,7 +97,7 @@ export default function HeadOfDepartmentPage() {
           className="text-center max-w-3xl mx-auto space-y-3 mb-6"
         >
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-graphik font-semibold text-[#224292] mb-4 tracking-tighter leading-tight">
-            Heads of the <span className="text-[#ffc107]">Institution</span> <span className="text-2xl md:text-3xl lg:text-4xl font-normal text-slate-500 block sm:inline">(Institutional Leadership)</span>
+            Heads of the <span className="text-[#ffc107]">Institution</span>
           </h1>
 
           <div className="flex items-center justify-center gap-2 mb-6 md:mb-8">

@@ -28,7 +28,7 @@ const AMENITIES = [
   {
     title: "Transportation Services",
     category: "Campus Mobility",
-    description: "KIOT offers a convenient and safe transportation service with its fleet of new buses, covering a 60 km radius in Salem, Namakkal, Dharmapuri, and Erode. The drivers possess over 10 years of extensive experience and prioritize the safety and well-being of commuters. This bus facility is also available for candidates visiting KIOT for off-campus recruitment and is extended for evening training programs, NSS camps, and field trips.",
+    description: "KIOT offers a convenient and safe transportation service with its fleet of new buses, covering an 80 km radius in Salem, Namakkal, Dharmapuri, and Erode. The drivers possess over 10 years of extensive experience and prioritize the safety and well-being of commuters. This bus facility is also available for candidates visiting KIOT for off-campus recruitment and is extended for evening training programs, NSS camps, and field trips.",
     icon: Bus,
     badgeColor: "bg-blue-50 text-blue-700 border-blue-200",
     themeColor: "#ffc107"

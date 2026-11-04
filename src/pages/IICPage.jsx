@@ -31,7 +31,7 @@ const IICPage = () => {
                     <div className="space-y-10">
                         <div>
                             <p className="text-black text-[15px] font-bold leading-relaxed mb-8 text-justify">
-                                The Institution's Innovation Council (IIC) is committed to fostering a culture of innovation, creativity, and entrepreneurship among both students and faculty members. It serves as a platform to inspire fresh ideas, encourage creative thinking, and strengthen problem-solving skills within the institution.
+                                The Institution's Innovation Council (IIC) is committed to fostering a culture of innovation, creativity, and entrepreneurship between both students and faculty members. It serves as a platform to inspire fresh ideas, encourage creative thinking, and strengthen problem-solving skills within the institution.
                             </p>
                         </div>
 
