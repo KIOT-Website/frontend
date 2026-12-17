@@ -410,35 +410,35 @@ export default function WecCellPage() {
       {
         sno: 2,
         nature: "Motivational Lecture",
-        name: "Celebration of International Day of the Girl Child 2023",
+        name: "Celebration of International Day of the Girl Child 2023 - Motivational Lecture on Empowering Women is Empowering Humanity",
         date: "11.10.2023",
-        resourcePerson: "Mrs. Roja Ramani (Clinical Psychologist, AP Medical)"
+        resourcePerson: "Mrs. Roja Ramani (Clinical Psychologist, AP Medical Center and Hospital, Salem)"
       },
       {
         sno: 3,
         nature: "Awareness Program",
         name: "POSH/ ICC Awareness & Grievances Redressal Meeting",
         date: "04.11.2023",
-        resourcePerson: "Dr. N. Santhiyakumari (Chairperson - POSH/ICC)"
+        resourcePerson: "Dr. N. Santhiyakumari (Chairperson - POSH/ICC) & Dr. T. K. Santhi (Faculty Counsellor WEC/ICC)"
       },
       {
         sno: 4,
         nature: "Motivational Speech",
         name: "Motivational Speech on Empower HER",
         date: "14.12.2023",
-        resourcePerson: "Ms. Bhuvana Nakul (IT Corporate mid-career)"
+        resourcePerson: "Ms. Bhuvana Nakul (IT Corporate mid-career, Transformational and Humaneness Coach, Coimbatore)"
       },
       {
         sno: 5,
         nature: "Competition",
-        name: "Competition in Mehandi and Rangoli on any unique theme",
+        name: "Competition in Mehandi and Rangoli on any unique themes",
         date: "27.12.2023",
         resourcePerson: "Internal Jury members"
       },
       {
         sno: 6,
         nature: "Competition",
-        name: "Competition on We Empower One Another",
+        name: "Competition on We Empower One Another (Poem/Painting/Essay/Drawing/Speech)",
         date: "10.01.2024",
         resourcePerson: "Internal Jury members"
       },
@@ -447,14 +447,14 @@ export default function WecCellPage() {
         nature: "Awareness Program",
         name: "Awareness Program on Ritu Vidhya Women's Health & Hygiene",
         date: "21.02.2024",
-        resourcePerson: "Dr. Gayathri Devi Kannan (K.G. Siddha, Kaviraj)"
+        resourcePerson: "Dr. Gayathri Devi Kannan (K.G. Siddha, Kaviraj Groups, Erode)"
       },
       {
         sno: 8,
         nature: "Motivational Program",
         name: "Motivational Program on Inspire Inclusion",
         date: "08.03.2024",
-        resourcePerson: "Mrs. N. Anicham Kanimozhi (Entrepreneur & Social Activist)"
+        resourcePerson: "Mrs. N. Anicham Kanimozhi (Entrepreneur & Social Activist, Anicham Store, Erode)"
       }
     ]
   }
