@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import { motion } from 'framer-motion'
+import { Link } from 'react-router-dom'
 import {
   Sparkles,
   Shield,
@@ -288,6 +289,41 @@ export default function WecCellPage() {
         name: 'Guest talk on "Navigating Challenging Choices"',
         date: "10.08.2026",
         resourcePerson: "Ms. Srividya Venkataramanan, Head - HR Financial Software System, Chennai."
+      },
+      {
+        sno: 4,
+        nature: "Awareness Program",
+        name: "Awareness Program on Women's Safety",
+        date: "22.08.2026",
+        resourcePerson: "Mrs. M. Arulmozhi, Sub-Inspector of Police, Singappen Special Force, Salem City."
+      },
+      {
+        sno: 5,
+        nature: "Guest Talk",
+        name: "Power of Thoughts",
+        date: "09.09.2026",
+        resourcePerson: "Dr. Roja Ramani, Consultant Clinical Psychologist, AP Medical Center and Hospital, Salem"
+      },
+      {
+        sno: 6,
+        nature: "Awareness Program",
+        name: 'Internal Committee Meeting and Orientation Programme on "A Safe and Respectful Workplace"',
+        date: "24.10.2026",
+        resourcePerson: "Dr. N. Santhiyakumari, Director - WEC, HE & CE &\nDr. T. K. Santhi, Presiding Officer - IC,\nDr. S. Rekha, Coordinator"
+      },
+      {
+        sno: 7,
+        nature: "Awareness Program",
+        name: 'Awareness and Orientation on "Breast Cancer"',
+        date: "30.10.2026",
+        resourcePerson: "Dr. M. Kathirvel Kumaran, Surgical Oncologist/Cancer Surgeon, KVK Cancer Care and Multi Speciality Hospital"
+      },
+      {
+        sno: 8,
+        nature: "Awareness Program",
+        name: "Awareness Programme on Cyber Safety and Women's Safety and Education",
+        date: "05.11.2026",
+        resourcePerson: "Mrs. J. Mattilda Josho, Inspector, Cyber Crime Dept\nMr. K. Velmurugan, Sub-Inspector, Cyber Crime\nMrs. M. Arulmozhi, Sub-Inspector of Police, Singappen Special Force, Salem City"
       }
     ],
     '2025 - 2026': [
@@ -835,12 +871,12 @@ export default function WecCellPage() {
               Constituted under the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 (POSH Act) to maintain zero tolerance against sexual harassment and ensure campus safety.
             </p>
           </div>
-          <a
-            href="/resources/student-life/ic"
-            className="px-6 py-3.5 bg-[#ffc107] hover:bg-white text-[#224292] font-black rounded-xl text-xs uppercase tracking-wider transition-all duration-300 shadow-md shrink-0 text-center"
+          <Link
+            to="/resources/student-life/ic"
+            className="px-6 py-3.5 bg-[#ffc107] hover:bg-white !text-[#224292] hover:!text-[#224292] font-black rounded-xl text-xs uppercase tracking-wider transition-all duration-300 shadow-md shrink-0 text-center"
           >
             View IC Details & Members &rarr;
-          </a>
+          </Link>
         </div>
       </div>
     </div>
