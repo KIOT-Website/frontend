@@ -110,6 +110,7 @@ const CegcPage = safeLazy(() => import('./pages/CegcPage'))
 const OracleAcademyPage = safeLazy(() => import('./pages/OracleAcademyPage'))
 const IeeePage = safeLazy(() => import('./pages/IeeePage'))
 const IeeePesPage = safeLazy(() => import('./pages/IeeePesPage'))
+const IeeeCsPage = safeLazy(() => import('./pages/IeeeCsPage'))
 const SaePage = safeLazy(() => import('./pages/SaePage'))
 const SocClubPage = safeLazy(() => import('./pages/SocClubPage'))
 const ElderlyChildcarePage = safeLazy(() => import('./pages/ElderlyChildcarePage'))
@@ -792,6 +793,14 @@ function App() {
         title: "IEEE PES Power & Energy Society Student Chapter | KIOT",
         desc: "Explore power systems, smart grids, sustainable energy challenges, and energy auditing workshops at IEEE PES KIOT."
       },
+      "/student-life/ieee-cs": {
+        title: "IEEE Computer Society Student Branch Chapter | KIOT",
+        desc: "Explore workshops, HackNova, Campus Coders League, alumni talks, and computing initiatives by IEEE Computer Society Student Branch Chapter at KIOT."
+      },
+      "/resources/student-life/ieee-cs": {
+        title: "IEEE Computer Society Student Branch Chapter | KIOT",
+        desc: "Explore workshops, HackNova, Campus Coders League, alumni talks, and computing initiatives by IEEE Computer Society Student Branch Chapter at KIOT."
+      },
       "/student-life/sae": {
         title: "SAE Collegiate Club | KIOT",
         desc: "Explore vehicle design challenges, electric karts, mini-bike fabrications, and drone modeling under SAE Collegiate Club at KIOT."
@@ -1336,6 +1345,8 @@ function App() {
                   <Route path="/resources/student-life/ieee" element={<IeeePage />} />
                   <Route path="/student-life/ieee-pes" element={<IeeePesPage />} />
                   <Route path="/resources/student-life/ieee-pes" element={<IeeePesPage />} />
+                  <Route path="/student-life/ieee-cs" element={<IeeeCsPage />} />
+                  <Route path="/resources/student-life/ieee-cs" element={<IeeeCsPage />} />
                   <Route path="/student-life/sae" element={<SaePage />} />
                   <Route path="/resources/student-life/sae" element={<SaePage />} />
                   <Route path="/student-life/soc-club" element={<SocClubPage />} />

@@ -264,13 +264,13 @@ export default function ProfessionalSocietyPage() {
       id: 16,
       name: "IEEE - Computer Society Student Branch Chapter",
       dept: "CSE",
-      facultyIC: "Mrs. E. Krithika",
+      facultyIC: "Mrs. E. Kiruthika",
       tag: "IEEE-CS",
       icon: Code2,
       color: "bg-gradient-to-r from-blue-600 to-indigo-800",
       tagColor: "bg-blue-100 text-blue-950 border-blue-200",
       desc: "Specializes in computer engineering, algorithmic thinking, software engineering research, cloud technologies, and computing workshops.",
-      route: null
+      route: "/resources/student-life/ieee-cs"
     },
     {
       id: 17,
